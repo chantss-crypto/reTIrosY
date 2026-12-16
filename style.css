@@ -1,0 +1,58 @@
+*{box-sizing:border-box}
+:root{font:15px/1.53 "Segoe UI",Arial,sans-serif;color:#142744;background:#f3f6fa;--line:#dde5ef;--muted:#51657e}
+body,h1,h2,p{margin:0}
+.wrap{width:min(1170px,93%);margin:auto}
+header{background:#0b1c34;color:white}
+.bar,nav,.tools,.group,strong,.meta{display:flex;align-items:center;gap:14px}
+.bar{height:68px}
+strong{font-size:23px;letter-spacing:-.8px;gap:8px}
+.brand{border-left:1px solid #43526a;padding-left:15px;color:#cad8ed}
+small,footer{font-size:13px;color:var(--muted)}
+.bar small{margin-left:auto;color:#bfcee2}
+nav{gap:30px;overflow:auto}
+nav a{white-space:nowrap;color:#beccdf;padding:11px 0 14px;border-bottom:3px solid transparent}
+nav a.active,nav a:hover{color:white;border-color:#51e5c4;text-decoration:none}
+a{color:#1854b9;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+main{padding:30px 0}
+.hero{background:linear-gradient(112deg,#112c56,#17468b 72%,#0c617e);color:white;position:relative;overflow:hidden;border-radius:16px;padding:31px 36px}
+.hero svg{position:absolute;right:0;top:0;height:100%;width:46%;pointer-events:none}
+.hero>div{position:relative;max-width:65%}
+.hero p{color:#e1ecff}
+label,.label,th{font:600 11px/1.5 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}
+.hero .label{color:#79f4d7}
+h1{font-size:clamp(31px,4vw,47px);letter-spacing:-1.6px;line-height:1.2;margin:7px 0}
+h2{font-size:21px;letter-spacing:-.5px}
+.meta{margin-top:22px;font-size:13px;flex-wrap:wrap}
+.meta span{border-left:1px solid #ffffff50;padding-left:15px}
+.meta span:first-child{border:0;padding:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:18px}
+article,.sheet{border:1px solid var(--line);border-radius:13px;background:white;box-shadow:0 3px 7px #12284904}
+article{padding:21px;display:grid;gap:8px;align-content:start}
+article p,td p,.note{font-size:14px;color:var(--muted)}
+article b{font-size:20px;letter-spacing:-.45px}
+article a{font-size:14px}
+.tools{margin:29px 0 14px;justify-content:space-between;flex-wrap:wrap}
+.group{gap:6px;flex-wrap:wrap}
+button,select,input{font:inherit;font-size:14px;background:white;color:#294363;border:1px solid #cdd9e7;border-radius:7px;padding:8px 12px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:#2869b7}
+button.active{background:#173964;color:white;border-color:#173964}
+.sheet{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+td,th{padding:16px 19px;vertical-align:top}
+th{background:#f9fbfe;padding-block:12px}
+td{border-top:1px solid var(--line)}
+td p{margin-top:4px;max-width:510px}
+td:first-child,td:last-child,.date{white-space:nowrap}
+tr:hover td{background:#f8fbff}
+.tag,.code{display:inline-block;font-size:12px;font-weight:600;color:#1b54ad;background:#e9f1ff;padding:3px 9px;border-radius:6px}
+.Assessment{color:#6742ad;background:#f2ecff}
+.Reimbursement{color:#00725c;background:#def8ee}
+.code{margin-right:9px;color:#385371;background:#edf2f7;font-family:monospace}
+.note{margin-top:15px}
+footer.wrap{padding:19px 0 30px;border-top:1px solid var(--line)}
+@media(max-width:740px){.hero{padding:23px}.hero>div{max-width:100%}.hero svg{opacity:.17;width:90%}.bar small{display:none}nav{gap:21px}main{padding-top:16px}.meta{gap:8px}.meta span{padding-left:8px}td,th{padding:12px}td p{min-width:215px}.cards{gap:10px}.bar{height:56px}nav a{font-size:14px}}
+@media(max-width:740px){table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(100%);height:1px;overflow:hidden}tr{padding:10px 15px;border-bottom:1px solid var(--line)}td,td:first-child,td:last-child{white-space:normal;padding:5px 0;border:none}td:before{content:attr(data-label);display:block;text-transform:uppercase;letter-spacing:1px;font-size:10px;font-weight:600;color:var(--muted);margin-bottom:3px}td p{min-width:0}td .date{display:inline;margin-right:8px}nav{gap:7px 17px;flex-wrap:wrap}nav a{padding:5px 0}}
+@media(max-width:740px){thead{width:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%)}.sheet{position:relative}td{overflow-wrap:anywhere}}
+@media(max-width:520px){.brand{font-size:12px;line-height:1.25;max-width:115px}}

@@ -1,0 +1,41 @@
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+const {pathToFileURL}=require('node:url')
+;(async()=>{
+ const browser=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge'})
+ try{
+ for(const width of [1440,390]){
+ const page=await browser.newPage({viewport:{width,height:1024}})
+ const errors=[]
+ page.on('pageerror',e=>errors.push(e.message))
+ await page.goto(pathToFileURL(require('node:path').resolve('index.html')).href)
+ const count=()=>page.locator('tbody tr').count()
+ assert.equal(await count(),6)
+ if(width===1440)await page.screenshot({path:'preview.png',fullPage:true})
+ await page.selectOption('#region','IT')
+ assert.equal(await count(),1)
+ await page.selectOption('#type','Approval')
+ assert.equal(await count(),0)
+ await page.click('#reset')
+ assert.equal(await count(),6)
+ for(const key of ['regions','sources','medtwin','passport']){
+ await page.click('a[href="#'+key+'"]')
+ await page.waitForSelector('nav a.active[href="#'+key+'"]')
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ if(key==='regions')assert.equal(await page.locator('article').count(),10)
+ if(key==='sources'){
+ assert.equal(await count(),21)
+ await page.fill('#query','aifa')
+ assert.equal(await count(),1)
+ const [file]=await Promise.all([page.waitForEvent('download'),page.click('#download')])
+ const audit=JSON.parse(require('node:fs').readFileSync(await file.path(),'utf8'))
+ assert.equal(new Set(audit.sources.map(s=>s.id)).size,21)
+ for(const e of audit.events) assert(audit.sources.some(s=>s.id===e.source))
+ }
+ }
+ assert.deepEqual(errors,[])
+ console.log(width,'passed')
+ await page.close()
+ }
+ }finally{await browser.close()}
+})()
