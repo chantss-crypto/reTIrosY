@@ -53,7 +53,7 @@ function regions(){
  }).join('')+'</div>'
 }
 function centre(){
- view.innerHTML=hero('Data intelligence centre','Source register','Review dates, coverage and reuse constraints for the original research audit.',[sources.length+' sources','3 automated feeds','Reviewed '+date(audit.reviewed)])+
+ view.innerHTML=hero('Data intelligence centre','Source register','Review dates, coverage and reuse constraints for the original research audit.',[sources.length+' sources','4 automated feeds','Reviewed '+date(audit.reviewed)])+
  '<div class="tools"><h2 id="count"></h2><div class="group">'+picker()+'<input id="query" type="search" aria-label="Search sources" placeholder="Search sources"><button id="download">Export JSON ↓</button></div></div>'+
  '<div id="rows"></div>'+note('Check intervals are proposed. See the Agency monitor for automated retrieval dates. Rights links require review before redistribution. Dates are event and publication dates respectively. Export includes the full audit.')
  byId('download').onclick=()=>{
@@ -84,8 +84,8 @@ function medtwin(){
  ])+note('No simulated activity is displayed. Any future benchmark assumptions should be labelled separately from site observations.')
 }
 function route(){
- const page=location.hash.slice(1)
- const pages={passport,monitor,regions,sources:centre,medtwin}
+ const page=location.hash.slice(1).split('/')[0]
+ const pages={passport,monitor,companies,trials,regions,sources:centre,medtwin}
  const key=Object.hasOwn(pages,page)?page:'passport'
  document.querySelectorAll('nav a').forEach(a=>{a.classList.toggle('active',a.hash==='#'+key);a.setAttribute('aria-current',a.hash==='#'+key?'page':'false')})
  pages[key]();window.scrollTo(0,0)

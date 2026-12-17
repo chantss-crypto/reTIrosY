@@ -9,10 +9,20 @@ A research prototype for comparing pharmaceutical decisions across markets. Star
 Open [index.html](index.html) in a browser. The interface and JSON export work offline. Following source links requires internet access. No build, account, API key or subscription is required.
 
 - **Drug passport** filters six historical records by market and event type.
-- **Agency monitor** searches collected records for Keytruda, Opdivo and Humira by brand, ingredient or identifier. Export JSON includes the full snapshot and download metadata.
+- **Agency monitor** searches collected records for Keytruda, Opdivo, Humira, Yervoy, Repatha, Trulicity, Mounjaro and Taltz by brand, ingredient or identifier. Export JSON includes the full snapshot and download metadata.
 - **Regional intelligence** maps ten jurisdictions to public sources, including four markets without reviewed product events.
 - **Data intelligence centre** searches 17 pharmaceutical and four hospital sources. Export JSON downloads the complete source register and six milestones. Supplementary cards are presentation content in app.js.
 - **Hospital data audit** uses Harrogate to illustrate the difference between hospital and provider aggregates. It is independent of MedTwin.
+
+## Companies and clinical trials
+
+The Companies tab compares consolidated annual revenue, R&D expense and R&D as a share of revenue. [companies.json](companies.json) holds issuer identifiers, selected products and financial statement figures in millions of US dollars. Select a product to see related trials. Associations represent reported portfolios and imply neither exclusive rights nor trial sponsorship.
+
+The reviewed values for calendar 2024 and 2025 come from the comparative income statements in the FY 2025 filings of [Merck](https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm), [AbbVie](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm), [Bristol Myers Squibb](https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm), [Amgen](https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm) and [Eli Lilly](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm). Use reported R&D excluding separately presented acquisition charges. Accounting classifications vary.
+
+The initial [SEC CompanyFacts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) requests returned HTTP 403. The project defaults to reviewed data. Live refresh is optional and unverified. It requires a local SEC_CONTACT environment variable containing an authorised email for the [SEC request header](https://www.sec.gov/about/webmaster-frequently-asked-questions). Run `python collect.py SEC` to update only financials. The collector pairs annual USD facts by accession and checks 2025 against the reviewed values. Failures retain previous records.
+
+Clinical trials use [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api). The weekly collector takes up to 50 search results per active ingredient, ordered by latest posted update. It keeps interventional trials with the ingredient in a drug or biological intervention name and merges matches by NCT identifier. Comparator arms can qualify. This sample cannot establish total pipeline size, sponsor market share or efficacy. Search by sponsor, intervention, title or NCT identifier. Run `python collect.py Trials` to refresh it independently. The Agency Monitor export includes all feeds.
 
 ## Research status
 
@@ -36,7 +46,7 @@ On Windows, run `./schedule.ps1` once from PowerShell to register **reTIrosY wee
 
 ## GitHub portfolio
 
-The eventual static website needs index.html, style.css, data.js, feeds.js, monitor.js and app.js. It runs without a server-side database or API proxy. No paid runners or automatic publication are configured. Review redistribution rights and hosting visibility before launch.
+The eventual static website needs index.html, style.css, data.js, feeds.js, monitor.js, research.js and app.js. It runs without a server-side database or API proxy. No paid runners or automatic publication are configured. Review redistribution rights and hosting visibility before launch.
 
 ## Checks
 

@@ -15,6 +15,30 @@ class CollectorTests(unittest.TestCase):
             keytruda, = [r for r in self.data[agency]["rows"] if r["name"] == "Keytruda"]
             self.assertEqual(keytruda["date"], expected)
 
+    def test_company_and_trial_links(self):
+        names = [name for c in self.data["SEC"]["rows"] for name in c["products"]]
+        self.assertCountEqual(names, collect.WATCH)
+        studies = self.data["Trials"]["rows"]
+        self.assertEqual(len(studies), len({s["id"] for s in studies}))
+        self.assertEqual(set(names), {b for s in studies for b in s["matches"]})
+        for s in studies:
+            for brand, interventions in s["matches"].items():
+                self.assertTrue(all(collect.WATCH[brand][0] in v.casefold() for v in interventions))
+
+    def test_annual_facts(self):
+        company = collect.COMPANIES[0]
+        base = dict(form="10-K", fy=2025, fp="FY", start="2025-01-01", end="2025-12-31",
+                    filed="2026-02-01", accn="0000310158-26-000063")
+        gaap = {}
+        for tag, key in [("Revenues", "revenue"), ("ResearchAndDevelopmentExpense", "rd")]:
+            annual = dict(base, val=company["annual"][0][key]*1000000)
+            gaap[tag] = {"units": {"USD": [annual, dict(annual, form="10-Q", val=0)]}}
+        doc = {"cik": company["cik"], "facts": {"us-gaap": gaap}}
+        self.assertEqual(collect.annual_facts(company, doc)[0]["revenue"], 65011)
+        gaap["Revenues"]["units"]["USD"][0]["val"] = 1
+        with self.assertRaises(ValueError):
+            collect.annual_facts(company, doc)
+
     def test_pack_identity(self):
         rows = self.data["AIFA"]["rows"]
         self.assertIn("044386023", {r["id"] for r in rows})

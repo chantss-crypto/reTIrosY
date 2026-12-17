@@ -18,7 +18,7 @@ const {pathToFileURL}=require('node:url')
  assert.equal(await count(),0)
  await page.click('#reset')
  assert.equal(await count(),6)
- for(const key of ['monitor','regions','sources','medtwin','passport']){
+ for(const key of ['monitor','companies','trials','regions','sources','medtwin','passport']){
  await page.click('a[href="#'+key+'"]')
  await page.waitForSelector('nav a.active[href="#'+key+'"]')
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
@@ -37,6 +37,24 @@ const {pathToFileURL}=require('node:url')
   const [file]=await Promise.all([page.waitForEvent('download'),page.click('#exportFeed')])
   const feeds=JSON.parse(require('node:fs').readFileSync(await file.path(),'utf8'))
   for(const key of ['FDA','EMA','AIFA']) assert(feeds[key].success)
+ }
+ if(key==='companies'){
+  assert.equal(await count(),5)
+  await page.selectOption('#fy','2024')
+  await page.fill('#issuer','Keytruda')
+  assert.match(await page.locator('tbody').textContent(),/64,168/)
+  await page.click('a[href="#trials/Keytruda"]')
+  await page.waitForSelector('#brand')
+  assert.equal(await page.inputValue('#brand'),'Keytruda')
+  assert(await count()>0)
+ }
+ if(key==='trials'){
+  assert(await count()>0)
+  const id=(await page.locator('tbody a').first().textContent()).match(/NCT\d{8}/)[0]
+  await page.fill('#term',id)
+  assert.equal(await count(),1)
+  await page.fill('#term','zz-no-match')
+  assert.equal(await count(),0)
  }
  if(key==='regions')assert.equal(await page.locator('article').count(),10)
  if(key==='sources'){

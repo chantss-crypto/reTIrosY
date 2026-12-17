@@ -1,0 +1,110 @@
+[
+  {
+    "id": "MRK",
+    "name": "Merck & Co.",
+    "cik": "0000310158",
+    "products": [
+      "Keytruda"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 65011,
+        "rd": 15789
+      },
+      {
+        "year": 2024,
+        "revenue": 64168,
+        "rd": 17938
+      }
+    ]
+  },
+  {
+    "id": "ABBV",
+    "name": "AbbVie",
+    "cik": "0001551152",
+    "products": [
+      "Humira"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 61160,
+        "rd": 9096
+      },
+      {
+        "year": 2024,
+        "revenue": 56334,
+        "rd": 12791
+      }
+    ]
+  },
+  {
+    "id": "BMY",
+    "name": "Bristol Myers Squibb",
+    "cik": "0000014272",
+    "products": [
+      "Opdivo",
+      "Yervoy"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 48194,
+        "rd": 9951
+      },
+      {
+        "year": 2024,
+        "revenue": 48300,
+        "rd": 11159
+      }
+    ]
+  },
+  {
+    "id": "AMGN",
+    "name": "Amgen",
+    "cik": "0000318154",
+    "products": [
+      "Repatha"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 36751,
+        "rd": 7272
+      },
+      {
+        "year": 2024,
+        "revenue": 33424,
+        "rd": 5964
+      }
+    ]
+  },
+  {
+    "id": "LLY",
+    "name": "Eli Lilly",
+    "cik": "0000059478",
+    "products": [
+      "Mounjaro",
+      "Trulicity",
+      "Taltz"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 65179,
+        "rd": 13337
+      },
+      {
+        "year": 2024,
+        "revenue": 45043,
+        "rd": 10991
+      }
+    ]
+  }
+]
