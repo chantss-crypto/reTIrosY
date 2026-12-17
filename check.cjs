@@ -18,10 +18,26 @@ const {pathToFileURL}=require('node:url')
  assert.equal(await count(),0)
  await page.click('#reset')
  assert.equal(await count(),6)
- for(const key of ['regions','sources','medtwin','passport']){
+ for(const key of ['monitor','regions','sources','medtwin','passport']){
  await page.click('a[href="#'+key+'"]')
  await page.waitForSelector('nav a.active[href="#'+key+'"]')
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ if(key==='monitor'){
+  assert(await count()>6)
+  await page.fill('#medicine','pembrolizumab')
+  await page.selectOption('#agency','FDA')
+  assert.equal(await count(),1)
+  assert.match(await page.locator('tbody').textContent(),/BLA125514/)
+  await page.selectOption('#agency','EMA')
+  assert.match(await page.locator('tbody').textContent(),/003820/)
+  await page.selectOption('#agency','AIFA')
+  assert(await count()>0)
+  await page.fill('#medicine','044386023')
+  assert.equal(await count(),1)
+  const [file]=await Promise.all([page.waitForEvent('download'),page.click('#exportFeed')])
+  const feeds=JSON.parse(require('node:fs').readFileSync(await file.path(),'utf8'))
+  for(const key of ['FDA','EMA','AIFA']) assert(feeds[key].success)
+ }
  if(key==='regions')assert.equal(await page.locator('article').count(),10)
  if(key==='sources'){
  assert.equal(await count(),21)
