@@ -10,4 +10,12 @@ Phase 3A saved at e6073b9. Expanded the independent trial watchlist to 20 medici
 
 Verified seven offline tests and desktop/mobile browser checks. Run python -B -m unittest and node check.cjs before the next release.
 
-Resume with versioned indications and payer-specific updates. Separate active from historical access decisions before drawing coverage conclusions. Preserve the 50-result sample disclosure. Add a partial-refresh strategy for trial ingredients when an individual source fails. SEC API still optional and unverified. No paid services or deployment enabled.
+## Phase 3C · Completed
+
+Previous checkpoint f16321c. Two live trial runs returned 603 unique studies across 20 ingredients. The weekly collector handles failures independently, keeps prior links and exposes stale sources. The partial-failure test covers a shared trial, a timeout and recovery.
+
+Market access now tracks 19 sourced events covering seven products. Nine payer records, eight assessments and two registry changes. NICE TA588 is superseded. The dated TA1162 snapshot separates guidance from routine commissioning. Cross-links preserve medicine selection. JSON exports retain version details. These records are manually reviewed, with no live eligibility determination.
+
+Validation passed eight offline tests and Edge at 1440 and 390 CSS pixels including export, version filters, linked navigation and ingredient provenance. Weekly collection remains local. The financial baseline uses reviewed 10-K statements. No new credentials, metered runners or public deployment.
+
+Next phase can start from index.html. Preserve access.js in the static build. Keep the two 50-result sample disclosures and distinguish legal holders from financial parents. Public deployment remains a separate decision.

@@ -136,32 +136,60 @@ def aifa(meta):
     return sorted(rows, key=lambda row: row["id"])
 
 
-def trials(meta):
+def trials(meta, brand, ingredient):
     rows = {}
+    query = urlencode({"query.intr": ingredient, "pageSize": 50,
+                       "sort": "LastUpdatePostDate:desc", "countTotal": "true"})
+    doc = json.loads(fetch("https://clinicaltrials.gov/api/v2/studies?" + query, meta))
+    meta[-1].update(ingredient=ingredient, total=doc["totalCount"])
+    for study in doc["studies"]:
+        p = study["protocolSection"]
+        info = p["identificationModule"]
+        nct = info["nctId"]
+        require(re.fullmatch(r"NCT[0-9]{8}", nct), "Invalid trial ID")
+        status = p["statusModule"]
+        design = p["designModule"]
+        interventions = p.get("armsInterventionsModule", {}).get("interventions", [])
+        matches = [i["name"] for i in interventions if i["type"] in ("DRUG", "BIOLOGICAL")
+                   and re.search(r"\b" + ingredient + r"\b", i["name"], re.I)]
+        if not matches or design["studyType"] != "INTERVENTIONAL":
+            continue
+        row = rows.setdefault(nct, dict(id=nct, title=info["briefTitle"],
+            status=status["overallStatus"], updated=status["lastUpdatePostDateStruct"]["date"],
+            sponsor=p["sponsorCollaboratorsModule"]["leadSponsor"]["name"],
+            phases=design.get("phases", []), matches={}))
+        row["matches"][brand] = matches
+    require(rows and all(r["status"] and r["updated"] for r in rows.values()), "Trial gap")
+    return list(rows.values())
+
+
+def refresh_trials(previous):
+    attempted = now()
+    merged, files, failures = {}, [], {}
+    old_files = {f["ingredient"]: f for f in previous.get("files", [])}
     for brand, ingredient in TRIAL_WATCH.items():
-        query = urlencode({"query.intr": ingredient, "pageSize": 50,
-                           "sort": "LastUpdatePostDate:desc", "countTotal": "true"})
-        doc = json.loads(fetch("https://clinicaltrials.gov/api/v2/studies?" + query, meta))
-        meta[-1].update(ingredient=ingredient, total=doc["totalCount"])
-        for study in doc["studies"]:
-            p = study["protocolSection"]
-            info = p["identificationModule"]
-            nct = info["nctId"]
-            require(re.fullmatch(r"NCT[0-9]{8}", nct), "Invalid trial ID")
-            status = p["statusModule"]
-            design = p["designModule"]
-            interventions = p.get("armsInterventionsModule", {}).get("interventions", [])
-            matches = [i["name"] for i in interventions if i["type"] in ("DRUG", "BIOLOGICAL")
-                       and re.search(r"\b" + ingredient + r"\b", i["name"], re.I)]
-            if not matches or design["studyType"] != "INTERVENTIONAL":
-                continue
-            row = rows.setdefault(nct, dict(id=nct, title=info["briefTitle"],
-                status=status["overallStatus"], updated=status["lastUpdatePostDateStruct"]["date"],
-                sponsor=p["sponsorCollaboratorsModule"]["leadSponsor"]["name"],
-                phases=design.get("phases", []), matches={}))
-            row["matches"][brand] = matches
-    require({b for r in rows.values() for b in r["matches"]} == set(TRIAL_WATCH), "Trial gap")
-    return sorted(rows.values(), key=lambda r: r["updated"], reverse=True)
+        prior = [r for r in previous.get("rows", []) if brand in r["matches"]]
+        meta = []
+        try:
+            rows = trials(meta, brand, ingredient)
+            require(len(rows) >= .8 * len(prior), "Unexpected ingredient count drop")
+            files.append(dict(meta[0], brand=brand, accepted=len(rows)))
+        except Exception as error:
+            failures[brand] = type(error).__name__
+            rows = prior
+            if ingredient in old_files:
+                files.append(dict(old_files[ingredient], brand=brand, accepted=len(prior)))
+        for r in rows:
+            key = r["id"]
+            old = merged.get(key, {})
+            matches = old.get("matches", {}) | {brand: r["matches"][brand]}
+            latest = r if r["updated"] >= old.get("updated", "") else old
+            merged[key] = dict(latest, matches=matches)
+    if len(failures) == len(TRIAL_WATCH):
+        return dict(previous, attempted=attempted, error="Failed", failures=failures)
+    return dict(attempted=attempted, success=previous.get("success") if failures else now(),
+                error="Partial" if failures else None, failures=failures, files=files,
+                rows=sorted(merged.values(), key=lambda r: r["updated"], reverse=True))
 
 
 SOURCES = {"FDA": fda, "EMA": ema, "AIFA": aifa, "Trials": trials}
@@ -223,12 +251,13 @@ def financials(previous):
 
 
 def refresh(loader, previous):
+    if loader is trials:
+        return refresh_trials(previous)
     meta = []
     attempted = now()
     try:
         rows = loader(meta)
-        if loader is not trials:
-            require({r["name"] for r in rows} == set(WATCH), "Missing product")
+        require({r["name"] for r in rows} == set(WATCH), "Missing product")
         require(len({r["id"] for r in rows}) == len(rows), "Duplicate identifier")
         require(all(r["status"] for r in rows), "Missing status")
         require(len(rows) >= len(previous.get("rows", [])) * .8, "Unexpected count drop")

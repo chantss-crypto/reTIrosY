@@ -8,7 +8,7 @@ function stage(r){
 }
 function pipeline(){
  view.innerHTML='<div class="top"><div><small>RESEARCH WORKSPACE</small><h1>Pipeline overview</h1></div><a class="action" href="#directory">Explore directory ↗</a></div>'+
- '<section class="metrics">'+[[directory.length,'EU medicines','directory'],[holders.length,'Authorisation holders','directory'],[studies.length,'Sampled trials','trials'],[brandsList.length,'Trial watchlist','trials']].map(([n,l,h])=>`<a href="#${h}"><span>${l} ↗</span><b>${n.toLocaleString('en-US')}</b></a>`).join('')+'</section>'+
+ trialWarning()+'<section class="metrics">'+[[directory.length,'EU medicines','directory'],[holders.length,'Authorisation holders','directory'],[studies.length,'Sampled trials','trials'],[brandsList.length,'Trial watchlist','trials']].map(([n,l,h])=>`<a href="#${h}"><span>${l} ↗</span><b>${n.toLocaleString('en-US')}</b></a>`).join('')+'</section>'+
  '<div class="tools"><h2>Trial activity</h2><div class="group"><select aria-label="Medicine" id="drug"><option value="">All tracked medicines</option>'+choices(brandsList)+'</select><select id="state" aria-label="Status"><option value="">All statuses</option>'+choices([...new Set(studies.map(r=>r.status))].sort())+'</select></div></div><div id="analysis"></div>'
  function draw(){
   const rows=studies.filter(r=>(!byId('drug').value||r.matches[byId('drug').value])&&(!byId('state').value||r.status===byId('state').value))
@@ -53,21 +53,3 @@ const assessments=[
  ['Ibrance','2017-12-20','With an aromatase inhibitor for previously untreated HR-positive, HER2-negative locally advanced or metastatic breast cancer.',495],
  ['Spinraza','2019-07-24','5q spinal muscular atrophy under managed access conditions at publication.',588]
 ]
-function access(){
- const evidence=events.filter(e=>e.type!=='Approval').map(e=>['Keytruda',markets[source(e.source).market],e.type,e.date||e.published,e.scope,cite(e.source)])
- for(const [drug,day,indication,scope,url] of funding)evidence.push([drug,'Italy','Reimbursement',day,'<b>'+indication+'</b><p>'+scope+'</p>',link(url,'AIFA · SSN')])
- for(const [drug,day,scope,id] of assessments)evidence.push([drug,'United Kingdom','Assessment',day,scope,link('https://www.nice.org.uk/guidance/ta'+id,'NICE TA'+id)])
- evidence.sort((a,b)=>a[0].localeCompare(b[0])||a[3].localeCompare(b[3]))
- const list=(id,title,i)=>'<select aria-label="'+title+'" id="'+id+'"><option value="">'+title+'</option>'+choices([...new Set(evidence.map(r=>r[i]))].sort())+'</select>'
- view.innerHTML='<h1>Market access</h1>'+note('Historical evidence by indication. Italian dates show when SSN reimbursement applied to the stated population. NICE dates show guidance publication. These milestones cannot establish current eligibility or time to access.')+
- '<div class="tools">'+list('product','All medicines',0)+list('country','All markets',1)+list('kind','All evidence',2)+'<button id="clearAccess">Reset</button></div><div id="decisions"></div>'
- function draw(){
-  const rows=evidence.filter(r=>['product','country','kind'].every((id,i)=>!byId(id).value||byId(id).value===r[i]))
-  const funded=rows.filter(r=>r[2]==='Reimbursement').length
-  byId('decisions').innerHTML='<div class="cards">'+card('Italian SSN',funded+' funding records','Indication-specific decisions')+card('HTA and guidance',(rows.length-funded)+' assessments','Separate from funding')+card('Coverage',new Set(rows.map(r=>r[0])).size+' medicines','No verified net prices')+'</div><div class="tools"><h2>Decision history</h2></div>'+
-  (rows.length?table(['Product','Market','Evidence','Date','Population and restrictions','Source'],rows.map(([brand,m,type,d,scope,url])=>['<a href="#trials/'+brand+'">'+brand+' →</a>',m,type,date(d),scope,url])):'<article>No record in this sample. Missing evidence does not mean funding was refused.</article>')
- }
- for(const id of ['product','country','kind'])byId(id).onchange=draw
- byId('clearAccess').onclick=access
- draw()
-}

@@ -10,7 +10,9 @@ The dashboard separates the eight-medicine regulatory watchlist from 20 trial in
 
 The company view adds [Pfizer](https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm), [Gilead](https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm) and [Biogen](https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm). Annual revenue change equals current revenue divided by the prior year minus one. Missing prior years show a dash. The reviewed 10-K figures remain available offline.
 
-Market access tracks historical notices for six medicines. Each row links to the original source. Filters count documents, not patient coverage. No inference of current reimbursement, net price or launch delay is supported.
+Market access tracks 19 dated events for seven medicines. Filter by medicine, jurisdiction, pathway, event type, version and indication. Export selection produces JSON with sources and dates. Counts are events. A single document can support distinct funding and assessment events.
+
+The Spinraza example distinguishes superseded NICE TA588 from [TA1162](https://www.nice.org.uk/guidance/ta1162) and the NHS England funding date. Active at 4 June 2026 refers only to the situation described at publication. Latest documented identifies the selected update in this snapshot. Historical records may still apply. The two Mounjaro records concern different indications in different systems. No inference of current reimbursement, net price or launch delay is supported.
 
 ## Explore locally
 
@@ -52,9 +54,13 @@ The collector verifies identities, rejects missing brands, duplicate identifiers
 
 On Windows, run `./schedule.ps1` once from PowerShell to register **reTIrosY weekly public data refresh** for Mondays at 09:00 local time. It runs under the signed-in user and requests catch-up after missed starts. Keep the project at its registered path. Disable the task in Task Scheduler to pause collection. The task only updates local feeds.js. Review changes before committing to GitHub.
 
+### Trial refresh behaviour
+
+Each ingredient is checked separately. A failed download, absent matches or a drop greater than 20% retains that ingredient’s previous matches and fetch time for review. Other ingredients can advance. Shared studies use the most recently posted study metadata and retain the accepted ingredient links. The last full refresh advances only when every ingredient succeeds. A partial run reports a warning and exits with status 1. See Clinical trials for ingredient-level fetch times and the Agency monitor export for error types.
+
 ## GitHub portfolio
 
-The eventual static website needs index.html, style.css, data.js, feeds.js, monitor.js, research.js, phase.js, theme.css and app.js. It runs without a server-side database or API proxy. No paid runners or automatic publication are configured. Review redistribution rights and hosting visibility before launch.
+The eventual static website needs index.html, style.css, data.js, feeds.js, monitor.js, research.js, phase.js, access.js, theme.css and app.js. It runs without a server-side database or API proxy. No paid runners or automatic publication are configured. Review redistribution rights and hosting visibility before launch.
 
 ## Checks
 

@@ -14061,189 +14061,230 @@ const feeds = {
     ]
   },
   "Trials": {
-    "attempted": "2026-12-21T13:20:52+00:00",
-    "success": "2026-12-21T13:21:08+00:00",
+    "attempted": "2026-12-21T13:53:29+00:00",
+    "success": "2026-12-21T13:53:45+00:00",
     "error": null,
+    "failures": {},
     "files": [
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=pembrolizumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:52+00:00",
+        "fetched": "2026-12-21T13:53:30+00:00",
         "bytes": 3145106,
         "modified": null,
         "sha256": "da7f0a665b6131477f234ef22f4b01fffe91ca662648c2de8aa173b3eee4fcd0",
         "ingredient": "pembrolizumab",
-        "total": 3030
+        "total": 3030,
+        "brand": "Keytruda",
+        "accepted": 42
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nivolumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:54+00:00",
+        "fetched": "2026-12-21T13:53:31+00:00",
         "bytes": 2592253,
         "modified": null,
         "sha256": "734a9880c0a8007c5a34526f6f3c6e1d34065b7ed4bc86a1763e41bb1a1d6a18",
         "ingredient": "nivolumab",
-        "total": 2054
+        "total": 2054,
+        "brand": "Opdivo",
+        "accepted": 40
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=adalimumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:54+00:00",
+        "fetched": "2026-12-21T13:53:32+00:00",
         "bytes": 1130237,
         "modified": null,
         "sha256": "458efabc8c66b21464cb70992cda93b1281782cc0f38d033ccc622647f3099d3",
         "ingredient": "adalimumab",
-        "total": 807
+        "total": 807,
+        "brand": "Humira",
+        "accepted": 26
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ipilimumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:55+00:00",
+        "fetched": "2026-12-21T13:53:32+00:00",
         "bytes": 2258716,
         "modified": null,
         "sha256": "d53a4ce4540308ab7388a42f299ebe8e97dd07e2c3cc817bc388d97c284128e5",
         "ingredient": "ipilimumab",
-        "total": 999
+        "total": 999,
+        "brand": "Yervoy",
+        "accepted": 46
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=evolocumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:56+00:00",
+        "fetched": "2026-12-21T13:53:33+00:00",
         "bytes": 2064863,
         "modified": null,
         "sha256": "72d5c1082f5f0fdde71cc76962fd06f147f6711133350692a3f9a816d129f3cb",
         "ingredient": "evolocumab",
-        "total": 167
+        "total": 167,
+        "brand": "Repatha",
+        "accepted": 27
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=dulaglutide&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:56+00:00",
+        "fetched": "2026-12-21T13:53:34+00:00",
         "bytes": 1588478,
         "modified": null,
         "sha256": "883b20050cf9fc8b25af8f04385128cffcbeab3ca9c146b093f5d47604834f6c",
         "ingredient": "dulaglutide",
-        "total": 145
+        "total": 145,
+        "brand": "Trulicity",
+        "accepted": 28
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tirzepatide&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:57+00:00",
+        "fetched": "2026-12-21T13:53:35+00:00",
         "bytes": 1438688,
         "modified": null,
         "sha256": "a24522b8b84bfcb0a5d843df80b9cab5d691530f5e7e9e3bc7765154eda6bf73",
         "ingredient": "tirzepatide",
-        "total": 335
+        "total": 335,
+        "brand": "Mounjaro",
+        "accepted": 32
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ixekizumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:57+00:00",
+        "fetched": "2026-12-21T13:53:36+00:00",
         "bytes": 2781010,
         "modified": null,
         "sha256": "50e18c79a9a192d53acba170fc511386efe86f6ef7de95d42da2502c2e91292f",
         "ingredient": "ixekizumab",
-        "total": 76
+        "total": 76,
+        "brand": "Taltz",
+        "accepted": 36
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=palbociclib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:20:58+00:00",
+        "fetched": "2026-12-21T13:53:37+00:00",
         "bytes": 2472792,
         "modified": null,
         "sha256": "6799442f759b7141f40359a26b61875fe6dad0fa58260ed1d0de915075349b22",
         "ingredient": "palbociclib",
-        "total": 446
+        "total": 446,
+        "brand": "Ibrance",
+        "accepted": 40
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tofacitinib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:00+00:00",
+        "fetched": "2026-12-21T13:53:38+00:00",
         "bytes": 1182502,
         "modified": null,
         "sha256": "82c7ac9c741a96d7543c2ea6e30e91e4c24681558ff99b19f3aed4da45058f14",
         "ingredient": "tofacitinib",
-        "total": 323
+        "total": 323,
+        "brand": "Xeljanz",
+        "accepted": 34
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=remdesivir&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:01+00:00",
+        "fetched": "2026-12-21T13:53:38+00:00",
         "bytes": 2128103,
         "modified": null,
         "sha256": "02de42a99d1b909f7e399aaa17b477663f0432967ac0ab5b3bf978a3ee7a5a80",
         "ingredient": "remdesivir",
-        "total": 133
+        "total": 133,
+        "brand": "Veklury",
+        "accepted": 31
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sacituzumab+govitecan&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:01+00:00",
+        "fetched": "2026-12-21T13:53:39+00:00",
         "bytes": 1884707,
         "modified": null,
         "sha256": "0162c251840c80428abe5694482ae6cf4e55265e50367c185bbf68bc4e052297",
         "ingredient": "sacituzumab govitecan",
-        "total": 174
+        "total": 174,
+        "brand": "Trodelvy",
+        "accepted": 44
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=dimethyl+fumarate&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:02+00:00",
+        "fetched": "2026-12-21T13:53:40+00:00",
         "bytes": 1771701,
         "modified": null,
         "sha256": "a98db13fd4010507bc47445818a831a046c03251264aea5b08db9397ec47adb7",
         "ingredient": "dimethyl fumarate",
-        "total": 149
+        "total": 149,
+        "brand": "Tecfidera",
+        "accepted": 19
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nusinersen&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:03+00:00",
+        "fetched": "2026-12-21T13:53:41+00:00",
         "bytes": 2045692,
         "modified": null,
         "sha256": "cb5e7db88acf72a058abd2fbaa09b6a1ff162fed843da55b720be4add1db2e8e",
         "ingredient": "nusinersen",
-        "total": 61
+        "total": 61,
+        "brand": "Spinraza",
+        "accepted": 12
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=abemaciclib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:04+00:00",
+        "fetched": "2026-12-21T13:53:42+00:00",
         "bytes": 2071620,
         "modified": null,
         "sha256": "9011cbf2622b6d6e8d2b2f63893aa48373e2c4ddf559456920cfb1f638bbfd22",
         "ingredient": "abemaciclib",
-        "total": 302
+        "total": 302,
+        "brand": "Verzenios",
+        "accepted": 40
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=baricitinib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:05+00:00",
+        "fetched": "2026-12-21T13:53:42+00:00",
         "bytes": 2114921,
         "modified": null,
         "sha256": "229b0161061775baa7183e415d2cec6992316b6e575374f771bebcf027169bc4",
         "ingredient": "baricitinib",
-        "total": 202
+        "total": 202,
+        "brand": "Olumiant",
+        "accepted": 40
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=apremilast&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:06+00:00",
+        "fetched": "2026-12-21T13:53:43+00:00",
         "bytes": 1460275,
         "modified": null,
         "sha256": "2a82ca9d848349f96140b3979a3697e4a13b74362669fbbc0f4ca8d1f8b7c9a1",
         "ingredient": "apremilast",
-        "total": 175
+        "total": 175,
+        "brand": "Otezla",
+        "accepted": 36
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=risankizumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:07+00:00",
+        "fetched": "2026-12-21T13:53:44+00:00",
         "bytes": 1289762,
         "modified": null,
         "sha256": "59454fc727b7032c334805d49288ec63a43d89b0c8f88bde9dbfc657ec737a17",
         "ingredient": "risankizumab",
-        "total": 124
+        "total": 124,
+        "brand": "Skyrizi",
+        "accepted": 27
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=upadacitinib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:08+00:00",
+        "fetched": "2026-12-21T13:53:45+00:00",
         "bytes": 1646418,
         "modified": null,
         "sha256": "80ba72be1bc4be8ce76ac65cc00fbda75a7393b6e714eb03fa8c31318c1bed6c",
         "ingredient": "upadacitinib",
-        "total": 185
+        "total": 185,
+        "brand": "Rinvoq",
+        "accepted": 27
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=apixaban&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T13:21:08+00:00",
+        "fetched": "2026-12-21T13:53:45+00:00",
         "bytes": 1040373,
         "modified": null,
         "sha256": "508d313b1571129700bfd6acd4910f721496f3e1b2a9f69711865b7217c39708",
         "ingredient": "apixaban",
-        "total": 487
+        "total": 487,
+        "brand": "Eliquis",
+        "accepted": 29
       }
     ],
     "rows": [

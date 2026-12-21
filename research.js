@@ -42,22 +42,40 @@ function companies(){
  byId('issuer').oninput=byId('fy').onchange=byId('sort').onchange=draw
  draw()
 }
+function trialWarning(){
+ const f=feeds.Trials
+ if(!f?.error)return ''
+ const affected=Object.keys(f.failures||{}).join(', ')
+ return '<article role="status"><b>Incomplete refresh</b><p>Previous records retained where available. '+safe(affected||'See source export for details')+'</p></article>'
+}
+function trialSources(){
+ const f=feeds.Trials
+ const rows=(f?.files||[]).map(file=>[
+  safe(file.ingredient),file.accepted??'—',safe(file.fetched.slice(0,16).replace('T',' ')),
+  f.failures?.[file.brand]?'Retained after error':'Retrieved'
+ ])
+ return '<details class="feed-details"><summary>Ingredient retrieval history · latest snapshot</summary>'+
+ note('Times in UTC. A study can match multiple ingredients. A failed refresh retains the last accepted matches for that ingredient.')+
+ table(['Ingredient','Matches','Last success','Status'],rows)+'</details>'
+}
 function trials(){
  const brands=[...new Set(issuers.flatMap(c=>c.products))].sort(),selected=location.hash.split('/')[1]
  const f=feeds.Trials
  view.innerHTML=hero('ClinicalTrials.gov','Clinical trials','Recent interventional studies with a named drug or biological intervention.',
- [studies.length+' unique studies',f?.success?'Retrieved '+date(f.success.slice(0,10)):'No successful retrieval',f?.error?'Refresh failed':'Weekly collection'])+
+ [studies.length+' unique studies',f?.success?'Last full refresh '+date(f.success.slice(0,10)):'No successful retrieval',f?.error?'Incomplete refresh':'Weekly collection'])+trialWarning()+
  '<div class="tools"><h2 id="matches"></h2><div class="group"><select id="brand" aria-label="Watchlist medicine"><option value="">All medicines</option>'+choices(brands)+'</select>'+
  '<select id="phase" aria-label="Phase"><option value="">All phases</option>'+choices([...new Set(studies.flatMap(s=>s.phases))].sort())+'</select>'+
  '<input type="search" id="term" placeholder="Sponsor, title or NCT ID" aria-label="Search studies"></div></div>'+
  note('Sampled from the 50 most recently updated search results per ingredient. A match can be a comparator or combination. Brand labels identify watchlist ingredients. They do not establish use of that brand, company sponsorship or regulatory evidence.')+
- '<div id="results" class="study-list"></div>'
+ trialSources()+'<div id="relatedAccess"></div><div id="results" class="study-list"></div>'
  if(brands.includes(selected))byId('brand').value=selected
  function draw(){
   const brand=byId('brand').value,phase=byId('phase').value,q=byId('term').value.toLowerCase().trim()
   const rows=studies.filter(r=>(!brand||r.matches[brand])&&(!phase||r.phases.includes(phase))&&
    [r.sponsor,r.title,r.id,...Object.values(r.matches).flat()].join(' ').toLowerCase().includes(q))
   byId('matches').textContent=rows.length+' studies'
+  byId('relatedAccess').innerHTML=brand&&policyRecords().some(r=>r.drug===brand)?
+   '<a href="#access/'+brand+'">View '+brand+' access decisions →</a>':''
   byId('results').innerHTML=rows.length?table(['Study','Intervention match','Lead sponsor','Phase / status','Updated'],rows.map(r=>[
    link('https://clinicaltrials.gov/study/'+r.id,r.id)+'<p>'+safe(r.title)+'</p>',
    Object.entries(r.matches).map(([b,n])=>'<b>'+safe(b)+'</b><p>'+safe(n.join(', '))+'</p>').join(''),

@@ -56,6 +56,37 @@ class CollectorTests(unittest.TestCase):
                 for key in ("rows", "success", "files"):
                     self.assertEqual(result[key], previous[key])
 
+    def test_partial_refresh_merges_shared_studies_and_recovers(self):
+        watch = {"First": "one", "Second": "two"}
+        old = {"success": "old", "files": [{"ingredient": "two", "fetched": "old"}],
+               "rows": [{"id": "NCT00000001", "updated": "2024-01-01",
+                         "matches": {"Second": ["two"]}}]}
+
+        def partial(meta, brand, ingredient):
+            if brand == "Second":
+                raise TimeoutError()
+            return ok(meta, brand, ingredient)
+
+        def ok(meta, brand, ingredient):
+            meta.append({"ingredient": ingredient, "fetched": "new"})
+            return [{"id": "NCT00000001", "updated": "2025-01-01",
+                     "matches": {brand: [ingredient]}}]
+
+        with patch.dict(collect.TRIAL_WATCH, watch, clear=True):
+            with patch("collect.trials", side_effect=partial):
+                result = collect.refresh_trials(old)
+            self.assertEqual(result["failures"], {"Second": "TimeoutError"})
+            self.assertEqual(result["success"], "old")
+            self.assertEqual(result["files"][1]["fetched"], "old")
+            self.assertEqual(len(result["rows"]), 1)
+            self.assertEqual(set(result["rows"][0]["matches"]), set(watch))
+            self.assertEqual(result["rows"][0]["updated"], "2025-01-01")
+            with patch("collect.trials", side_effect=ok):
+                recovered = collect.refresh_trials(result)
+            self.assertIsNone(recovered["error"])
+            self.assertFalse(recovered["failures"])
+            self.assertNotEqual(recovered["success"], "old")
+
     def test_duplicate_rejected(self):
         old = self.data["EMA"]
         result = collect.refresh(lambda _: old["rows"] * 2, old)

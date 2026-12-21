@@ -29,3 +29,6 @@ td:first-child{white-space:normal}td{overflow-wrap:anywhere}select,input,button{
 .ranking button:hover{background:#f5f2ff}
 .ranking i{background:linear-gradient(100deg,#5d24ce,#ac86fc);height:13px;border-radius:4px}
 .ranking span{text-align:right;font-variant-numeric:tabular-nums}
+.feed-details{padding:16px;background:white;margin:16px 0;border-radius:14px}
+.feed-details summary{cursor:pointer;color:#602bc2;font-weight:600}
+.feed-details .sheet{margin-top:12px}
