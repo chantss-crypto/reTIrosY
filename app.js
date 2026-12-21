@@ -85,12 +85,9 @@ function medtwin(){
 }
 function route(){
  const page=location.hash.slice(1).split('/')[0]
- const pages={passport,monitor,companies,trials,regions,sources:centre,medtwin}
- const key=Object.hasOwn(pages,page)?page:'passport'
+ const pages={pipeline,directory:directoryPage,access,passport,monitor,companies,trials,regions,sources:centre,medtwin}
+ const key=Object.hasOwn(pages,page)?page:'pipeline'
  document.querySelectorAll('nav a').forEach(a=>{a.classList.toggle('active',a.hash==='#'+key);a.setAttribute('aria-current',a.hash==='#'+key?'page':'false')})
  pages[key]();window.scrollTo(0,0)
 }
 window.onhashchange=route;route()
-
-
-

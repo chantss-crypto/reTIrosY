@@ -85,6 +85,16 @@ def ema(meta):
     doc = json.loads(fetch(EMA, meta))
     require(len(doc["data"]) == doc["meta"]["total_records"], "Incomplete EMA feed")
     meta[0]["generated"] = doc["meta"]["timestamp"]
+    directory = []
+    for r in doc["data"]:
+        if r["category"] != "Human" or r["medicine_status"] != "Authorised":
+            continue
+        directory.append(dict(name=r["name_of_medicine"], id=r["ema_product_number"],
+            holder=r["marketing_authorisation_developer_applicant_holder"],
+            ingredient=r["active_substance"], url=r["medicine_url"],
+            authorised=r["marketing_authorisation_date"]))
+    require(len(directory)>500 and all(x["name"] and x["id"] for x in directory), "Directory incomplete")
+    meta[0]["directory"] = sorted(directory, key=lambda x:x["name"].casefold())
     rows = []
     for name, (ingredient, _, identifier) in WATCH.items():
         item, = [r for r in doc["data"] if r["ema_product_number"] == identifier]
