@@ -26,6 +26,13 @@ WATCH = {
     "Mounjaro": ("tirzepatide", "NDA215866", "EMEA/H/C/005620"),
     "Taltz": ("ixekizumab", "BLA125521", "EMEA/H/C/003943"),
 }
+TRIAL_WATCH = {name: row[0] for name, row in WATCH.items()} | {
+    "Ibrance": "palbociclib", "Xeljanz": "tofacitinib", "Veklury": "remdesivir",
+    "Trodelvy": "sacituzumab govitecan", "Tecfidera": "dimethyl fumarate",
+    "Spinraza": "nusinersen", "Verzenios": "abemaciclib", "Olumiant": "baricitinib",
+    "Otezla": "apremilast", "Skyrizi": "risankizumab", "Rinvoq": "upadacitinib",
+    "Eliquis": "apixaban",
+}
 COMPANIES = json.loads(OUTPUT.with_name("companies.json").read_text(encoding="utf-8"))
 FDA = "https://api.fda.gov/drug/drugsfda.json?search=application_number:"
 EMA = "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json"
@@ -131,7 +138,7 @@ def aifa(meta):
 
 def trials(meta):
     rows = {}
-    for brand, (ingredient, _, _) in WATCH.items():
+    for brand, ingredient in TRIAL_WATCH.items():
         query = urlencode({"query.intr": ingredient, "pageSize": 50,
                            "sort": "LastUpdatePostDate:desc", "countTotal": "true"})
         doc = json.loads(fetch("https://clinicaltrials.gov/api/v2/studies?" + query, meta))
@@ -153,7 +160,7 @@ def trials(meta):
                 sponsor=p["sponsorCollaboratorsModule"]["leadSponsor"]["name"],
                 phases=design.get("phases", []), matches={}))
             row["matches"][brand] = matches
-    require({b for r in rows.values() for b in r["matches"]} == set(WATCH), "Trial gap")
+    require({b for r in rows.values() for b in r["matches"]} == set(TRIAL_WATCH), "Trial gap")
     return sorted(rows.values(), key=lambda r: r["updated"], reverse=True)
 
 
@@ -212,7 +219,7 @@ def financials(previous):
             except Exception as error:
                 row.update(error=type(error).__name__, status="Refresh failed")
         rows.append(row)
-    return dict(rows=rows, units="USD millions", reviewed="2026-12-17")
+    return dict(rows=rows, units="USD millions", reviewed="2026-12-21")
 
 
 def refresh(loader, previous):

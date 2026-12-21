@@ -1,6 +1,6 @@
 const directory=feeds.EMA.files[0].directory||[]
 const holders=[...new Set(directory.map(x=>x.holder).filter(Boolean))].sort()
-const brandsList=issuers.flatMap(c=>c.products).sort()
+const brandsList=[...new Set(issuers.flatMap(c=>c.products))].sort()
 const stages=['Early 1','1','2','3','4','Other']
 function stage(r){
  const s=['EARLY_PHASE1','PHASE1','PHASE2','PHASE3','PHASE4'].findLastIndex(p=>r.phases.includes(p))
@@ -8,7 +8,7 @@ function stage(r){
 }
 function pipeline(){
  view.innerHTML='<div class="top"><div><small>RESEARCH WORKSPACE</small><h1>Pipeline overview</h1></div><a class="action" href="#directory">Explore directory ↗</a></div>'+
- '<section class="metrics">'+[[directory.length,'EU medicines','directory'],[holders.length,'Authorisation holders','directory'],[studies.length,'Sampled trials','trials'],[brandsList.length,'Tracked medicines','monitor']].map(([n,l,h])=>`<a href="#${h}"><span>${l} ↗</span><b>${n.toLocaleString('en-US')}</b></a>`).join('')+'</section>'+
+ '<section class="metrics">'+[[directory.length,'EU medicines','directory'],[holders.length,'Authorisation holders','directory'],[studies.length,'Sampled trials','trials'],[brandsList.length,'Trial watchlist','trials']].map(([n,l,h])=>`<a href="#${h}"><span>${l} ↗</span><b>${n.toLocaleString('en-US')}</b></a>`).join('')+'</section>'+
  '<div class="tools"><h2>Trial activity</h2><div class="group"><select aria-label="Medicine" id="drug"><option value="">All tracked medicines</option>'+choices(brandsList)+'</select><select id="state" aria-label="Status"><option value="">All statuses</option>'+choices([...new Set(studies.map(r=>r.status))].sort())+'</select></div></div><div id="analysis"></div>'
  function draw(){
   const rows=studies.filter(r=>(!byId('drug').value||r.matches[byId('drug').value])&&(!byId('state').value||r.status===byId('state').value))
@@ -40,10 +40,34 @@ function directoryPage(){
  }
  byId('lookup').oninput=byId('holder').onchange=()=>{page=0;draw()};draw()
 }
+const funding=[
+ ['Opdivo','2024-06-18','Advanced melanoma','Monotherapy for unresectable or metastatic melanoma from age 12.','https://www.aifa.gov.it/-/schede-monitoraggio-registro-opdivo-mel-metastatico'],
+ ['Spinraza','2017-09-28','5q spinal muscular atrophy','Registry notice for nusinersen in 5q SMA.','https://www.aifa.gov.it/en/-/pubblicazione-schede-di-monitoraggio-registro-spinraza-28-09-2017-'],
+ ['Ibrance','2018-01-06','HR-positive, HER2-negative breast cancer','Locally advanced or metastatic disease with an aromatase inhibitor, or with fulvestrant after prior endocrine therapy in women.','https://www.aifa.gov.it/en/-/pubblicazione-schede-di-monitoraggio-registro-ibrance-27-12-2017-'],
+ ['Trodelvy','2025-03-04','HR-positive, HER2-negative breast cancer','Adults with unresectable or metastatic disease and visceral metastases after endocrine treatment and at least two other systemic therapies for advanced disease.','https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-trodelvy-carcinoma-mammario-hr-/her2-'],
+ ['Repatha','2019-12-13','Familial hypercholesterolaemia','Extension including homozygous familial hypercholesterolaemia through age 80. Other groups have separate criteria.','https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-repatha-est-']
+]
+const assessments=[
+ ['Repatha','2016-06-22','Primary hypercholesterolaemia or mixed dyslipidaemia. Check cardiovascular risk and LDL criteria.',394],
+ ['Opdivo','2016-02-18','Monotherapy for advanced unresectable or metastatic melanoma.',384],
+ ['Ibrance','2017-12-20','With an aromatase inhibitor for previously untreated HR-positive, HER2-negative locally advanced or metastatic breast cancer.',495],
+ ['Spinraza','2019-07-24','5q spinal muscular atrophy under managed access conditions at publication.',588]
+]
 function access(){
- const evidence=events.slice(2).map(e=>['Keytruda',markets[source(e.source).market],e.type,e.date||e.published,e.scope,cite(e.source)])
- evidence.push(['Repatha','United Kingdom','Assessment','2016-06-22','Evolocumab for primary hypercholesterolaemia or mixed dyslipidaemia. Check subgroup criteria.',link('https://www.nice.org.uk/guidance/ta394','NICE TA394')])
- view.innerHTML='<h1>Market access</h1>'+note('Historical decisions by indication. An assessment alone does not establish funded access. Prices and current eligibility are unverified.')+'<div class="tools"><h2>Evidence comparison</h2><select aria-label="Evidence type" id="kind"><option value="">All evidence</option><option>Assessment</option><option>Reimbursement</option></select></div><div id="decisions"></div>'
- const draw=()=>{byId('decisions').innerHTML=table(['Product','Market','Evidence','Event or publication','Scope','Source'],evidence.filter(r=>!byId('kind').value||r[2]===byId('kind').value))}
- byId('kind').onchange=draw;draw()
+ const evidence=events.filter(e=>e.type!=='Approval').map(e=>['Keytruda',markets[source(e.source).market],e.type,e.date||e.published,e.scope,cite(e.source)])
+ for(const [drug,day,indication,scope,url] of funding)evidence.push([drug,'Italy','Reimbursement',day,'<b>'+indication+'</b><p>'+scope+'</p>',link(url,'AIFA · SSN')])
+ for(const [drug,day,scope,id] of assessments)evidence.push([drug,'United Kingdom','Assessment',day,scope,link('https://www.nice.org.uk/guidance/ta'+id,'NICE TA'+id)])
+ evidence.sort((a,b)=>a[0].localeCompare(b[0])||a[3].localeCompare(b[3]))
+ const list=(id,title,i)=>'<select aria-label="'+title+'" id="'+id+'"><option value="">'+title+'</option>'+choices([...new Set(evidence.map(r=>r[i]))].sort())+'</select>'
+ view.innerHTML='<h1>Market access</h1>'+note('Historical evidence by indication. Italian dates show when SSN reimbursement applied to the stated population. NICE dates show guidance publication. These milestones cannot establish current eligibility or time to access.')+
+ '<div class="tools">'+list('product','All medicines',0)+list('country','All markets',1)+list('kind','All evidence',2)+'<button id="clearAccess">Reset</button></div><div id="decisions"></div>'
+ function draw(){
+  const rows=evidence.filter(r=>['product','country','kind'].every((id,i)=>!byId(id).value||byId(id).value===r[i]))
+  const funded=rows.filter(r=>r[2]==='Reimbursement').length
+  byId('decisions').innerHTML='<div class="cards">'+card('Italian SSN',funded+' funding records','Indication-specific decisions')+card('HTA and guidance',(rows.length-funded)+' assessments','Separate from funding')+card('Coverage',new Set(rows.map(r=>r[0])).size+' medicines','No verified net prices')+'</div><div class="tools"><h2>Decision history</h2></div>'+
+  (rows.length?table(['Product','Market','Evidence','Date','Population and restrictions','Source'],rows.map(([brand,m,type,d,scope,url])=>['<a href="#trials/'+brand+'">'+brand+' →</a>',m,type,date(d),scope,url])):'<article>No record in this sample. Missing evidence does not mean funding was refused.</article>')
+ }
+ for(const id of ['product','country','kind'])byId(id).onchange=draw
+ byId('clearAccess').onclick=access
+ draw()
 }

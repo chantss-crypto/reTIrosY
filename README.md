@@ -2,7 +2,15 @@
 
 A research prototype for comparing pharmaceutical decisions across markets. Start with **Keytruda** and select Italy to see when public reimbursement took effect. Switch to Germany to see a benefit assessment for the same medicine. The two dates answer different questions.
 
-![Drug passport with six historical milestones](preview.png)
+![Pipeline activity dashboard](preview.png)
+
+## Phase 3
+
+The dashboard separates the eight-medicine regulatory watchlist from 20 trial ingredients and the larger EMA directory. Company links are selected portfolio relationships. Eliquis appears under two partners and counts once in the watchlist. EMA holder names do not establish parent ownership.
+
+The company view adds [Pfizer](https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm), [Gilead](https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm) and [Biogen](https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm). Annual revenue change equals current revenue divided by the prior year minus one. Missing prior years show a dash. The reviewed 10-K figures remain available offline.
+
+Market access tracks historical notices for six medicines. Each row links to the original source. Filters count documents, not patient coverage. No inference of current reimbursement, net price or launch delay is supported.
 
 ## Explore locally
 
@@ -18,7 +26,7 @@ Open [index.html](index.html) in a browser. The interface and JSON export work o
 
 The Companies tab compares consolidated annual revenue, R&D expense and R&D as a share of revenue. [companies.json](companies.json) holds issuer identifiers, selected products and financial statement figures in millions of US dollars. Select a product to see related trials. Associations represent reported portfolios and imply neither exclusive rights nor trial sponsorship.
 
-The reviewed values for calendar 2024 and 2025 come from the comparative income statements in the FY 2025 filings of [Merck](https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm), [AbbVie](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm), [Bristol Myers Squibb](https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm), [Amgen](https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm) and [Eli Lilly](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm). Use reported R&D excluding separately presented acquisition charges. Accounting classifications vary.
+The reviewed values for calendar 2023 through 2025 come from the comparative income statements in the FY 2025 filings of [Merck](https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm), [AbbVie](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm), [Bristol Myers Squibb](https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm), [Amgen](https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm) and [Eli Lilly](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm). Use reported R&D excluding separately presented acquisition charges. Accounting classifications vary.
 
 The initial [SEC CompanyFacts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) requests returned HTTP 403. The project defaults to reviewed data. Live refresh is optional and unverified. It requires a local SEC_CONTACT environment variable containing an authorised email for the [SEC request header](https://www.sec.gov/about/webmaster-frequently-asked-questions). Run `python collect.py SEC` to update only financials. The collector pairs annual USD facts by accession and checks 2025 against the reviewed values. Failures retain previous records.
 
@@ -46,7 +54,7 @@ On Windows, run `./schedule.ps1` once from PowerShell to register **reTIrosY wee
 
 ## GitHub portfolio
 
-The eventual static website needs index.html, style.css, data.js, feeds.js, monitor.js, research.js and app.js. It runs without a server-side database or API proxy. No paid runners or automatic publication are configured. Review redistribution rights and hosting visibility before launch.
+The eventual static website needs index.html, style.css, data.js, feeds.js, monitor.js, research.js, phase.js, theme.css and app.js. It runs without a server-side database or API proxy. No paid runners or automatic publication are configured. Review redistribution rights and hosting visibility before launch.
 
 ## Checks
 

@@ -17,13 +17,13 @@ class CollectorTests(unittest.TestCase):
 
     def test_company_and_trial_links(self):
         names = [name for c in self.data["SEC"]["rows"] for name in c["products"]]
-        self.assertCountEqual(names, collect.WATCH)
+        self.assertEqual(set(names), set(collect.TRIAL_WATCH))
         studies = self.data["Trials"]["rows"]
         self.assertEqual(len(studies), len({s["id"] for s in studies}))
         self.assertEqual(set(names), {b for s in studies for b in s["matches"]})
         for s in studies:
             for brand, interventions in s["matches"].items():
-                self.assertTrue(all(collect.WATCH[brand][0] in v.casefold() for v in interventions))
+                self.assertTrue(all(collect.TRIAL_WATCH[brand] in v.casefold() for v in interventions))
 
     def test_annual_facts(self):
         company = collect.COMPANIES[0]

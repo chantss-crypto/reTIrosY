@@ -17,6 +17,11 @@
         "year": 2024,
         "revenue": 64168,
         "rd": 17938
+      },
+      {
+        "year": 2023,
+        "revenue": 60115,
+        "rd": 30531
       }
     ]
   },
@@ -25,7 +30,9 @@
     "name": "AbbVie",
     "cik": "0001551152",
     "products": [
-      "Humira"
+      "Humira",
+      "Skyrizi",
+      "Rinvoq"
     ],
     "filing": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
     "annual": [
@@ -38,6 +45,11 @@
         "year": 2024,
         "revenue": 56334,
         "rd": 12791
+      },
+      {
+        "year": 2023,
+        "revenue": 54318,
+        "rd": 7675
       }
     ]
   },
@@ -47,7 +59,8 @@
     "cik": "0000014272",
     "products": [
       "Opdivo",
-      "Yervoy"
+      "Yervoy",
+      "Eliquis"
     ],
     "filing": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
     "annual": [
@@ -60,6 +73,11 @@
         "year": 2024,
         "revenue": 48300,
         "rd": 11159
+      },
+      {
+        "year": 2023,
+        "revenue": 45006,
+        "rd": 9299
       }
     ]
   },
@@ -68,7 +86,8 @@
     "name": "Amgen",
     "cik": "0000318154",
     "products": [
-      "Repatha"
+      "Repatha",
+      "Otezla"
     ],
     "filing": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
     "annual": [
@@ -81,6 +100,11 @@
         "year": 2024,
         "revenue": 33424,
         "rd": 5964
+      },
+      {
+        "year": 2023,
+        "revenue": 28190,
+        "rd": 4784
       }
     ]
   },
@@ -91,7 +115,9 @@
     "products": [
       "Mounjaro",
       "Trulicity",
-      "Taltz"
+      "Taltz",
+      "Verzenios",
+      "Olumiant"
     ],
     "filing": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
     "annual": [
@@ -104,6 +130,93 @@
         "year": 2024,
         "revenue": 45043,
         "rd": 10991
+      },
+      {
+        "year": 2023,
+        "revenue": 34124,
+        "rd": 9313
+      }
+    ]
+  },
+  {
+    "id": "PFE",
+    "name": "Pfizer",
+    "cik": "0000078003",
+    "products": [
+      "Ibrance",
+      "Xeljanz",
+      "Eliquis"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 62579,
+        "rd": 10437
+      },
+      {
+        "year": 2024,
+        "revenue": 63627,
+        "rd": 10822
+      },
+      {
+        "year": 2023,
+        "revenue": 59553,
+        "rd": 10679
+      }
+    ]
+  },
+  {
+    "id": "GILD",
+    "name": "Gilead Sciences",
+    "cik": "0000882095",
+    "products": [
+      "Veklury",
+      "Trodelvy"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 29443,
+        "rd": 5799
+      },
+      {
+        "year": 2024,
+        "revenue": 28754,
+        "rd": 5907
+      },
+      {
+        "year": 2023,
+        "revenue": 27116,
+        "rd": 5718
+      }
+    ]
+  },
+  {
+    "id": "BIIB",
+    "name": "Biogen",
+    "cik": "0000875045",
+    "products": [
+      "Tecfidera",
+      "Spinraza"
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm",
+    "annual": [
+      {
+        "year": 2025,
+        "revenue": 9890.6,
+        "rd": 1778.6
+      },
+      {
+        "year": 2024,
+        "revenue": 9675.9,
+        "rd": 1980.3
+      },
+      {
+        "year": 2023,
+        "revenue": 9835.6,
+        "rd": 2445.4
       }
     ]
   }

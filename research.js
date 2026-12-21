@@ -11,25 +11,39 @@ function companies(){
  '<div class="tools"><h2>Financial results</h2><div class="group"><select id="fy" aria-label="Fiscal year">'+choices(years)+'</select>'+
  '<input id="issuer" type="search" aria-label="Company or product" placeholder="Company, ticker or drug"><select id="sort" aria-label="Order"><option>Revenue</option><option>R&D</option><option>R&D share</option></select></div></div><div id="results"></div>'+
  note('R&D share equals research and development expense divided by annual revenue. Company totals cover all businesses. The medicine links show a selection from each portfolio. Trials can involve other sponsors.')+
- note('Reviewed figures come from FY 2025 filings, including comparative FY 2024 values. SEC CompanyFacts updates require a configured contact. The source link identifies the filing used for each row.')
+ note('Reviewed figures come from FY 2025 filings, including comparative FY 2023 and 2024 values. SEC CompanyFacts updates require a configured contact. The source link identifies the filing used for each row.')
  function draw(){
   const q=byId('issuer').value.toLowerCase().trim(),year=Number(byId('fy').value)
   const rows=issuers.filter(c=>[c.id,c.name,c.cik,...c.products].join(' ').toLowerCase().includes(q))
    .map(c=>({c,r:annual(c).find(v=>v.year===year)}))
   const score=({r})=>r?[r.revenue,r.rd,r.rd/r.revenue][byId('sort').selectedIndex]:-1
   rows.sort((a,b)=>score(b)-score(a))
-  byId('results').innerHTML=rows.length?table(['Company','Revenue','R&D','R&D share','Related trials','Filing'],rows.map(({c,r})=>[
-    '<b>'+safe(c.name)+'</b><p>'+c.id+' · CIK '+c.cik+'</p>',r?numberUSD(r.revenue):'—',r?numberUSD(r.rd):'—',r?pct(r.rd/r.revenue):'—',
+  const growth=(c,r)=>{
+   const prior=annual(c).find(v=>v.year===year-1)
+   if(!prior?.revenue||!r)return '—'
+   return (r.revenue>prior.revenue?'+':'')+pct(r.revenue/prior.revenue-1)
+  }
+  const max=Math.max(1,...rows.map(score))
+  const chart='<article class="ranking"><b>'+safe(byId('sort').value)+' · '+year+'</b>'+rows.filter(x=>x.r).map(x=>
+    '<button data-id="'+x.c.id+'">'+x.c.id+'<i style="width:'+100*score(x)/max+'%"></i><span>'+
+    (byId('sort').selectedIndex===2?pct(score(x)):'$'+numberUSD(score(x))+'m')+'</span></button>').join('')+
+    '<small>Select a ticker to focus the table. Select again to clear.</small></article>'
+  byId('results').innerHTML=rows.length?chart+table(['Company','Revenue','YoY','R&D','R&D share','Related trials','Filing'],rows.map(({c,r})=>[
+    '<b>'+safe(c.name)+'</b><p>'+c.id+' · CIK '+c.cik+'</p>',r?numberUSD(r.revenue):'—',growth(c,r),r?numberUSD(r.rd):'—',r?pct(r.rd/r.revenue):'—',
     c.products.map(p=>'<a href="#trials/'+p+'">'+p+' →</a>').join('<br>'),
     (r?link(r.filing||c.filing,'10-K')+'<br>'+(r.accession?'CompanyFacts':'Reviewed'):'Unavailable')+
     (c.error?'<br>Refresh failed':'')+(r?.accession?'<br>'+safe(c.success.slice(0,10)):'')
   ])):'<article>No matching company.</article>'
+  document.querySelectorAll('.ranking button').forEach(b=>b.onclick=()=>{
+   byId('issuer').value=q===b.dataset.id.toLowerCase()?'':b.dataset.id
+   draw()
+  })
  }
  byId('issuer').oninput=byId('fy').onchange=byId('sort').onchange=draw
  draw()
 }
 function trials(){
- const brands=issuers.flatMap(c=>c.products).sort(),selected=location.hash.split('/')[1]
+ const brands=[...new Set(issuers.flatMap(c=>c.products))].sort(),selected=location.hash.split('/')[1]
  const f=feeds.Trials
  view.innerHTML=hero('ClinicalTrials.gov','Clinical trials','Recent interventional studies with a named drug or biological intervention.',
  [studies.length+' unique studies',f?.success?'Retrieved '+date(f.success.slice(0,10)):'No successful retrieval',f?.error?'Refresh failed':'Weekly collection'])+

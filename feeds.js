@@ -14061,13 +14061,13 @@ const feeds = {
     ]
   },
   "Trials": {
-    "attempted": "2026-12-21T12:47:30+00:00",
-    "success": "2026-12-21T12:47:38+00:00",
+    "attempted": "2026-12-21T13:20:52+00:00",
+    "success": "2026-12-21T13:21:08+00:00",
     "error": null,
     "files": [
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=pembrolizumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:31+00:00",
+        "fetched": "2026-12-21T13:20:52+00:00",
         "bytes": 3145106,
         "modified": null,
         "sha256": "da7f0a665b6131477f234ef22f4b01fffe91ca662648c2de8aa173b3eee4fcd0",
@@ -14076,7 +14076,7 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nivolumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:33+00:00",
+        "fetched": "2026-12-21T13:20:54+00:00",
         "bytes": 2592253,
         "modified": null,
         "sha256": "734a9880c0a8007c5a34526f6f3c6e1d34065b7ed4bc86a1763e41bb1a1d6a18",
@@ -14085,7 +14085,7 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=adalimumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:33+00:00",
+        "fetched": "2026-12-21T13:20:54+00:00",
         "bytes": 1130237,
         "modified": null,
         "sha256": "458efabc8c66b21464cb70992cda93b1281782cc0f38d033ccc622647f3099d3",
@@ -14094,7 +14094,7 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ipilimumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:34+00:00",
+        "fetched": "2026-12-21T13:20:55+00:00",
         "bytes": 2258716,
         "modified": null,
         "sha256": "d53a4ce4540308ab7388a42f299ebe8e97dd07e2c3cc817bc388d97c284128e5",
@@ -14103,7 +14103,7 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=evolocumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:35+00:00",
+        "fetched": "2026-12-21T13:20:56+00:00",
         "bytes": 2064863,
         "modified": null,
         "sha256": "72d5c1082f5f0fdde71cc76962fd06f147f6711133350692a3f9a816d129f3cb",
@@ -14112,7 +14112,7 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=dulaglutide&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:36+00:00",
+        "fetched": "2026-12-21T13:20:56+00:00",
         "bytes": 1588478,
         "modified": null,
         "sha256": "883b20050cf9fc8b25af8f04385128cffcbeab3ca9c146b093f5d47604834f6c",
@@ -14121,7 +14121,7 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tirzepatide&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:37+00:00",
+        "fetched": "2026-12-21T13:20:57+00:00",
         "bytes": 1438688,
         "modified": null,
         "sha256": "a24522b8b84bfcb0a5d843df80b9cab5d691530f5e7e9e3bc7765154eda6bf73",
@@ -14130,12 +14130,120 @@ const feeds = {
       },
       {
         "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ixekizumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
-        "fetched": "2026-12-21T12:47:38+00:00",
+        "fetched": "2026-12-21T13:20:57+00:00",
         "bytes": 2781010,
         "modified": null,
         "sha256": "50e18c79a9a192d53acba170fc511386efe86f6ef7de95d42da2502c2e91292f",
         "ingredient": "ixekizumab",
         "total": 76
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=palbociclib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:20:58+00:00",
+        "bytes": 2472792,
+        "modified": null,
+        "sha256": "6799442f759b7141f40359a26b61875fe6dad0fa58260ed1d0de915075349b22",
+        "ingredient": "palbociclib",
+        "total": 446
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tofacitinib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:00+00:00",
+        "bytes": 1182502,
+        "modified": null,
+        "sha256": "82c7ac9c741a96d7543c2ea6e30e91e4c24681558ff99b19f3aed4da45058f14",
+        "ingredient": "tofacitinib",
+        "total": 323
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=remdesivir&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:01+00:00",
+        "bytes": 2128103,
+        "modified": null,
+        "sha256": "02de42a99d1b909f7e399aaa17b477663f0432967ac0ab5b3bf978a3ee7a5a80",
+        "ingredient": "remdesivir",
+        "total": 133
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sacituzumab+govitecan&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:01+00:00",
+        "bytes": 1884707,
+        "modified": null,
+        "sha256": "0162c251840c80428abe5694482ae6cf4e55265e50367c185bbf68bc4e052297",
+        "ingredient": "sacituzumab govitecan",
+        "total": 174
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=dimethyl+fumarate&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:02+00:00",
+        "bytes": 1771701,
+        "modified": null,
+        "sha256": "a98db13fd4010507bc47445818a831a046c03251264aea5b08db9397ec47adb7",
+        "ingredient": "dimethyl fumarate",
+        "total": 149
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=nusinersen&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:03+00:00",
+        "bytes": 2045692,
+        "modified": null,
+        "sha256": "cb5e7db88acf72a058abd2fbaa09b6a1ff162fed843da55b720be4add1db2e8e",
+        "ingredient": "nusinersen",
+        "total": 61
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=abemaciclib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:04+00:00",
+        "bytes": 2071620,
+        "modified": null,
+        "sha256": "9011cbf2622b6d6e8d2b2f63893aa48373e2c4ddf559456920cfb1f638bbfd22",
+        "ingredient": "abemaciclib",
+        "total": 302
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=baricitinib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:05+00:00",
+        "bytes": 2114921,
+        "modified": null,
+        "sha256": "229b0161061775baa7183e415d2cec6992316b6e575374f771bebcf027169bc4",
+        "ingredient": "baricitinib",
+        "total": 202
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=apremilast&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:06+00:00",
+        "bytes": 1460275,
+        "modified": null,
+        "sha256": "2a82ca9d848349f96140b3979a3697e4a13b74362669fbbc0f4ca8d1f8b7c9a1",
+        "ingredient": "apremilast",
+        "total": 175
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=risankizumab&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:07+00:00",
+        "bytes": 1289762,
+        "modified": null,
+        "sha256": "59454fc727b7032c334805d49288ec63a43d89b0c8f88bde9dbfc657ec737a17",
+        "ingredient": "risankizumab",
+        "total": 124
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=upadacitinib&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:08+00:00",
+        "bytes": 1646418,
+        "modified": null,
+        "sha256": "80ba72be1bc4be8ce76ac65cc00fbda75a7393b6e714eb03fa8c31318c1bed6c",
+        "ingredient": "upadacitinib",
+        "total": 185
+      },
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=apixaban&pageSize=50&sort=LastUpdatePostDate%3Adesc&countTotal=true",
+        "fetched": "2026-12-21T13:21:08+00:00",
+        "bytes": 1040373,
+        "modified": null,
+        "sha256": "508d313b1571129700bfd6acd4910f721496f3e1b2a9f69711865b7217c39708",
+        "ingredient": "apixaban",
+        "total": 487
       }
     ],
     "rows": [
@@ -14464,6 +14572,130 @@ const feeds = {
         }
       },
       {
+        "id": "NCT08004061",
+        "title": "Safety and Tolerability of AC-1101 Topical Gel in Mild-to-Moderate Alopecia Areata",
+        "status": "RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "TWi Biotechnology, Inc.",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "AC-1101 (Tofacitinib Topical Gel 2%)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07013474",
+        "title": "A Study to Learn About the Study Medicine Ibuzatrelvir in Adults With COVID-19 Who Are Severely Immunocompromised",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "Pfizer",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "remdesivir",
+            "placebo for remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04330690",
+        "title": "Treatments for COVID-19: Canadian Arm of the SOLIDARITY Trial",
+        "status": "COMPLETED",
+        "updated": "2026-12-18",
+        "sponsor": "Sunnybrook Health Sciences Centre",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT07367178",
+        "title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "MedSIR",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07818967",
+        "title": "A Study of Abemaciclib (LY2835219) in Healthy Participants",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib Tablet (Test Formulation)",
+            "Abemaciclib Tablet (Reference Formulation)",
+            "Abemaciclib Oral Granules (Test Formulation)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07499232",
+        "title": "A Study of Guselkumab Versus Risankizumab in Participants With Moderately to Severely Active Crohn's Disease",
+        "status": "RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "Janssen Research & Development, LLC",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT08002410",
+        "title": "REINTERPRET\uff1aEffects of Recaticimab Versus Atorvastatin on Glucose Metabolism in Patients With Hypercholesterolemia and Prediabetes: an Open-label, Multicenter, Randomized Controlled Trial",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "Nanjing Medical University",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab for injection"
+          ]
+        }
+      },
+      {
+        "id": "NCT05757869",
+        "title": "A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-18",
+        "sponsor": "Janssen Research & Development, LLC",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban",
+            "Apixaban Placebo"
+          ]
+        }
+      },
+      {
         "id": "NCT07349537",
         "title": "Study of RMC-5127 in Patients With Advanced KRAS G12V-Mutant Solid Tumors",
         "status": "RECRUITING",
@@ -14747,6 +14979,97 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07748208",
+        "title": "A Study Evaluating the Safety of Inavolisib and Fulvestrant With or Without Palbociclib in Participants With Advanced Breast Cancer (ABC) and Type 2 Diabetes",
+        "status": "RECRUITING",
+        "updated": "2026-12-17",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07504588",
+        "title": "Sacituzumab Govitecan With Bevacizumab Compared to Usual Chemotherapy (Carboplatin, Pegylated Liposomal Doxorubicin and Bevacizumab) for Treating Recurrent Platinum-Sensitive Ovarian Cancer After PARP Inhibitor Maintenance Therapy",
+        "status": "RECRUITING",
+        "updated": "2026-12-17",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07100106",
+        "title": "A Study to Evaluate the Effect of GDC-4198 Alone and in Combination With Giredestrant Versus Abemaciclib and Giredestrant in Participants With Locally Advanced or Metastatic Estrogen Receptor-Positive (ER+), Human Epidermal Growth Factor Receptor-Negative (HER2-) Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-17",
+        "sponsor": "Genentech, Inc.",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07870889",
+        "title": "Vortosiran in Atrial Fibrillation",
+        "status": "RECRUITING",
+        "updated": "2026-12-17",
+        "sponsor": "Ribocure Pharmaceuticals AB",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT07493304",
+        "title": "Treatment and Secondary Prevention of Venous Thromboembolism (VTE) in Adult Participants With Solid and Hematologic Cancers",
+        "status": "RECRUITING",
+        "updated": "2026-12-17",
+        "sponsor": "Regeneron Pharmaceuticals",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT07980791",
+        "title": "Periprocedural Anticoagulation in Right-Sided Supraventricular Tachycardia Ablation",
+        "status": "COMPLETED",
+        "updated": "2026-12-17",
+        "sponsor": "Semmelweis University",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
         "id": "NCT05533697",
         "title": "Study of mRNA-4359 Administered Alone and in Combination With Immune Checkpoint Blockade in Participants With Advanced Solid Tumors",
         "status": "RECRUITING",
@@ -14998,6 +15321,97 @@ const feeds = {
           "Mounjaro": [
             "Tirzepatide",
             "Tirzepatide Placebo"
+          ]
+        }
+      },
+      {
+        "id": "NCT05552001",
+        "title": "Safety and Efficacy Analysis of an Antibody Associated With a Chemotherapy for Patients With a Triple Negative Metastatic Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-16",
+        "sponsor": "UNICANCER",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT03606967",
+        "title": "Testing the Addition of an Individualized Vaccine to Durvalumab and Tremelimumab and Chemotherapy in Patients With Metastatic Triple Negative Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-16",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07483632",
+        "title": "A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With Relapsing Forms of Multiple Sclerosis (RMS)",
+        "status": "RECRUITING",
+        "updated": "2026-12-16",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT07998965",
+        "title": "JAK Inhibitor to STOP Beta Cell Loss",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-16",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06641089",
+        "title": "Evaluation of Sonelokimab in Patients With Active Psoriatic Arthritis and Anti-TNF\u03b1 Inadequate Response",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-16",
+        "sponsor": "MoonLake Immunotherapeutics AG",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07626411",
+        "title": "Stroke and Systemic Embolism Prevention in Adult Participants With Atrial Fibrillation",
+        "status": "RECRUITING",
+        "updated": "2026-12-16",
+        "sponsor": "Regeneron Pharmaceuticals",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
           ]
         }
       },
@@ -15307,6 +15721,81 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05633654",
+        "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
+        "status": "RECRUITING",
+        "updated": "2026-12-15",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan-hziy (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07340541",
+        "title": "Evolutionary Clinical Trial for Novel Biomarker-Driven Therapies",
+        "status": "RECRUITING",
+        "updated": "2026-12-15",
+        "sponsor": "UNC Lineberger Comprehensive Cancer Center",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "SERD* + abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07262983",
+        "title": "Evaluating the Safety and Tolerability of Baricitinib in Patients With Job Syndrome With Lupus-Like Disease and/or Atopic Dermatitis",
+        "status": "RECRUITING",
+        "updated": "2026-12-15",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Olumiant": [
+            "baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06923072",
+        "title": "Baricitinib in the Treatment of Kohlmeier-Degos Disease in Patients With Neurological Involvement",
+        "status": "RECRUITING",
+        "updated": "2026-12-15",
+        "sponsor": "National Heart, Lung, and Blood Institute (NHLBI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06454188",
+        "title": "A Study to Evaluate the Impact of Upadacitinib on Spondyloarthritis Outcomes in Patients With Active Psoriatic Arthritis",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-15",
+        "sponsor": "CARE ARTHRITIS LTD.",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib 15 MG [Rinvoq]"
+          ]
+        }
+      },
+      {
         "id": "NCT04462406",
         "title": "Using Biomarkers to Help Guide Safe Immunotherapy Discontinuation in Patients With Unresectable Stage IIIB-IV Melanoma, The PET-Stop Trial",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -15357,6 +15846,9 @@ const feeds = {
           ],
           "Yervoy": [
             "Nivolumab plus Ipilimumab"
+          ],
+          "Ibrance": [
+            "Palbociclib"
           ]
         }
       },
@@ -15531,6 +16023,9 @@ const feeds = {
         "matches": {
           "Humira": [
             "Adalimumab"
+          ],
+          "Rinvoq": [
+            "Upadacitinib"
           ]
         }
       },
@@ -15546,6 +16041,148 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05564377",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Locally Advanced or Advanced Solid Tumors, The ComboMATCH Screening Trial",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT02896335",
+        "title": "Palbociclib and Pembrolizumab In Central Nervous System Metastases",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "Massachusetts General Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05683418",
+        "title": "A Study to Evaluate the Safety and Tolerability of TOS-358 in Women With HR+ HER2- Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "Totus Medicines",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06065748",
+        "title": "A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Negative Advanced Breast Cancer Resistant to Adjuvant Endocrine Therapy (pionERA Breast Cancer)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05838521",
+        "title": "A Study of Sacituzumab Govitecan (IMMU-132) in Patients With Recurrent or Persistent Cervical Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "Yale University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT05601440",
+        "title": "Liquid-biopsy to Evaluate CDK4/6-inhibitor Resistant ER+/HER2- Metastatic Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "Canadian Cancer Trials Group",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT05386108",
+        "title": "Study of Abemaciclib and Elacestrant in Participants With Brain Metastasis Due to ER+/HER-2- Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "Stemline Therapeutics, Inc.",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04941274",
+        "title": "Abemaciclib in Patients With HIV-associated and HIV-negative Kaposi Sarcoma",
+        "status": "RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07933211",
+        "title": "A Study to Evaluate the Safety and Efficacy (How Well the Study Treatment Works) of ABBV-2294 in Adult Participants With Systemic Sclerosis That Are Currently Receiving Local Standard of Care Treatment, and to Determine the Best Dose of ABBV-2294 to be Evaluated Further.",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-14",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib",
+            "Placebo for Upadacitinib"
           ]
         }
       },
@@ -15719,6 +16356,131 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04985266",
+        "title": "A Trial of Early Detection of Molecular Relapse With Circulating Tumour DNA Tracking and Treatment With Palbociclib Plus Fulvestrant Versus Standard Endocrine Therapy in Patients With ER Positive HER2 Negative Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "Royal Marsden NHS Foundation Trust",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib 125Mg Tab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05563220",
+        "title": "Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Various Combination In Participants With Metastatic Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "Stemline Therapeutics, Inc.",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07988760",
+        "title": "Toripalimab Plus Palbociclib and Exemestane as Neoadjuvant Therapy for HR+/HER2- Early Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "Jin Wang",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Toripalimab plus Palbociclib and Exemestane as Neoadjuvant Therapy for HR+/HER2- BC"
+          ]
+        }
+      },
+      {
+        "id": "NCT04185883",
+        "title": "Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04579224",
+        "title": "Comparing the New Anti-cancer Drug Eribulin With Chemotherapy Against the Usual Chemotherapy Alone in Metastatic Urothelial Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07959510",
+        "title": "Phase II Trial of Irradiation Versus Irradiation With Abemaciclib in High-risk Meningioma, With Safety Lead-In",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "NRG Oncology",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03732703",
+        "title": "Myeloma-Developing Regimens Using Genomics (MyDRUG)",
+        "status": "COMPLETED",
+        "updated": "2026-12-11",
+        "sponsor": "Multiple Myeloma Research Consortium",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib, dexamethasone, ixazomib, pomalidomide"
+          ]
+        }
+      },
+      {
+        "id": "NCT06631287",
+        "title": "Randomized Double-Blind Placebo-Controlled Trial EValuating Baricitinib on PERSistent NEurologic and Cardiopulmonary Symptoms of Long COVID",
+        "status": "RECRUITING",
+        "updated": "2026-12-11",
+        "sponsor": "Wes Ely",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
         "id": "NCT04561206",
         "title": "Brentuximab Vedotin and Nivolumab for the Treatment of Patients With Relapsed/Refractory Classical Hodgkin Lymphoma",
         "status": "SUSPENDED",
@@ -15810,6 +16572,115 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04729907",
+        "title": "A Study to Learn About the Long-Term Safety of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who Took Part in an Earlier Nusinersen Trial",
+        "status": "COMPLETED",
+        "updated": "2026-12-10",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT07984769",
+        "title": "Novel AdaptiVe SIgnatera-guided Strategy With Giredestrant as Adjuvant Therapy for ER-positive Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-10",
+        "sponsor": "Alliance Foundation Trials, LLC.",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05372640",
+        "title": "Testing the Safety and Efficacy of the Combination of Two Anti-cancer Drugs, ZEN003694 and Abemaciclib, for Adult and Pediatric Patients (12-17 Years) With Metastatic or Unresectable NUT Carcinoma, Breast Cancer and Other Solid Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-12-10",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04528082",
+        "title": "Apremilast Pediatric Study in Children With Active Oral Ulcers Associated With Beh\u00e7et's Disease",
+        "status": "RECRUITING",
+        "updated": "2026-12-10",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07985354",
+        "title": "A Study to Evaluate the Efficacy, Safety, and Tolerability of Upadacitinib Add-On to Risankizumab or Upadacitinib Monotherapy in Adult Participants With Crohn's Disease With Risankizumab Inadequate Response",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-10",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Placebo for Risankizumab"
+          ],
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07772492",
+        "title": "A Study to Evaluate the Safety and Effectiveness of Upadacitinib in Pediatric Participants With Alopecia Areata",
+        "status": "RECRUITING",
+        "updated": "2026-12-10",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06742567",
+        "title": "Apixaban Prophylaxis for Prevention of Left Ventricular Thrombus Following Anterior Myocardial Infarction",
+        "status": "COMPLETED",
+        "updated": "2026-12-10",
+        "sponsor": "National Institute of Cardiovascular Diseases, Pakistan",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban 2.5 MG PO BID"
+          ]
+        }
+      },
+      {
         "id": "NCT05112601",
         "title": "Testing Nivolumab With or Without Ipilimumab in Deficient Mismatch Repair System (dMMR) Recurrent Endometrial Carcinoma",
         "status": "RECRUITING",
@@ -15881,6 +16752,99 @@ const feeds = {
         "matches": {
           "Mounjaro": [
             "Tirzepatide"
+          ]
+        }
+      },
+      {
+        "id": "NCT05675579",
+        "title": "A Phase II Study of Neoadjuvant Sacituzumab Govitecan and Pembrolizumab Therapy for Immunochemotherapy-resistant Early-stage Triple-negative Breast Cancer (TNBC)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-09",
+        "sponsor": "M.D. Anderson Cancer Center",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07438600",
+        "title": "Study of Sacituzumab Tirumotecan Combined With Toripalimab for Resectable Stage II-IIIB NSCLC",
+        "status": "RECRUITING",
+        "updated": "2026-12-09",
+        "sponsor": "Tianjin Medical University Cancer Institute and Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)+Toripalimab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06409390",
+        "title": "Sequential Therapies Modeled on Evolutionary Dynamics for Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-09",
+        "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06524544",
+        "title": "A Study Comparing the Combination of Pembrolizumab and Sacituzumab Govitecan-hziy Versus Standard of Care in the Treatment of Advanced Urothelial Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-09",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07779642",
+        "title": "Precision Medicine Adaptive Network Platform Trial in Hypoxemic Acute Respiratory Failure",
+        "status": "RECRUITING",
+        "updated": "2026-12-09",
+        "sponsor": "University of Colorado, Denver",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07175428",
+        "title": "Safety in Adult Participants With Atrial Fibrillation Who Are Treated With Anticoagulation",
+        "status": "RECRUITING",
+        "updated": "2026-12-09",
+        "sponsor": "Regeneron Pharmaceuticals",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
           ]
         }
       },
@@ -15965,6 +16929,120 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05768139",
+        "title": "First-in-Human Study of Tersolisib (STX-478) as Monotherapy and in Combination With Other Antineoplastic Agents in Participants With Advanced Solid Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07492641",
+        "title": "BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Treatment for Advanced or Metastatic Disease",
+        "status": "RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "BeOne Medicines",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04191499",
+        "title": "A Study Evaluating the Efficacy and Safety of Inavolisib + Palbociclib + Fulvestrant vs Placebo + Palbociclib + Fulvestrant in Participants With PIK3CA-Mutant, Hormone Receptor-Positive, HER2-Negative, Locally Advanced or Metastatic Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06161532",
+        "title": "Sacituzumab Govitecan With or Without Atezolizumab Immunotherapy in Rare Genitourinary Tumors (SMART) Such as High Grade Neuroendocrine Carcinomas, Adenocarcinoma, and Squamous Cell Bladder/Urinary Tract Cancer, Renal Medullary Carcinoma and Penile C...",
+        "status": "RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07776743",
+        "title": "A Study of Rocbrutinib in PRL-Positive Relapsing-Remitting Multiple Sclerosis",
+        "status": "RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "Guangzhou Lupeng Pharmaceutical Company LTD.",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT06548542",
+        "title": "Study of Targeted Therapies for the Treatment of Adult Participants With Moderate to Severe Crohn's Disease",
+        "status": "RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05701917",
+        "title": "DEFIANCE: RCT of ClotTriever System Versus Anticoagulation In Deep Vein Thrombosis",
+        "status": "RECRUITING",
+        "updated": "2026-12-08",
+        "sponsor": "Inari Medical",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Commercially available/market approved anticoagulation medication including but not limited to: Heparin Sodium, Coumadin, Rivaroxaban, Apixaban, etc."
+          ]
+        }
+      },
+      {
         "id": "NCT05836571",
         "title": "Testing Ipilimumab and Nivolumab Combination With or Without Cabozantinib in People >= 18 Years Old With Advanced Soft Tissue Sarcoma",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -16010,6 +17088,95 @@ const feeds = {
           "Mounjaro": [
             "Tirzepatide",
             "Tirzepatide Placebo"
+          ]
+        }
+      },
+      {
+        "id": "NCT04931342",
+        "title": "A Study Evaluating the Efficacy and Safety of Biomarker-Driven Therapies in Patients With Persistent or Recurrent Rare Epithelial Ovarian Tumors",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-07",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03424005",
+        "title": "A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in Patients With Metastatic or Locally Advanced Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-07",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04862663",
+        "title": "Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-07",
+        "sponsor": "AstraZeneca",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06654882",
+        "title": "Trial of Sequential Medications AfteR TNFi Failure in Juvenile Idiopathic Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-12-07",
+        "sponsor": "Duke University",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07908641",
+        "title": "Comparing the Extent to Which Apremilast is Made Available in the Body After Administration as an Extended-release or Immediate-release Formulation",
+        "status": "RECRUITING",
+        "updated": "2026-12-07",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast XR",
+            "Apremilast IR"
           ]
         }
       },
@@ -16121,6 +17288,223 @@ const feeds = {
         }
       },
       {
+        "id": "NCT03006172",
+        "title": "To Evaluate the Safety, Tolerability, and Pharmacokinetics of Inavolisib Single Agent in Participants With Solid Tumors and in Combination With Endocrine and Targeted Therapies in Participants With Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Genentech, Inc.",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03609047",
+        "title": "Adjuvant Palbociclib in Elderly Patients With Breast Cancer",
+        "status": "COMPLETED",
+        "updated": "2026-12-04",
+        "sponsor": "European Organisation for Research and Treatment of Cancer - EORTC",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07174336",
+        "title": "A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA)",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05382286",
+        "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice and Pembrolizumab in Patients With Previously Untreated, Locally Advanced Inoperable or Metastatic Triple-Negative Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT04724018",
+        "title": "Sacituzumab Govitecan Plus EV in Metastatic UC",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Dana-Farber Cancer Institute",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT05573126",
+        "title": "Phase 1/2 Study to Evaluate EP0062 as Monotherapy and in Combination in Patients With Advanced or Metastatic AR+/HER-2-/ER+ Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Ellipses Pharma",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07976943",
+        "title": "A Study to Evaluate the Safety, Tolerability, and Drug Levels of BMS-986547 Alone and as Combination Therapy in Participants With Advanced Solid Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Bristol-Myers Squibb",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07222137",
+        "title": "A Study of Baricitinib (LY3009104) for the Delay of Stage 3 Type 1 Diabetes in At-Risk Children and Adults",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07222332",
+        "title": "A Study of Baricitinib (LY3009104) to Preserve Beta Cell Function in Children and Adults Newly Diagnosed With Type 1 Diabetes (BARICADE-PRESERVE)",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05995353",
+        "title": "A Study to Assess Adverse Events, Change in Disease Activity, and How Intravenous and Subcutaneous Risankizumab Moves Through the Body of Pediatric Participants With Moderately to Severely Active Crohn's Disease",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07697456",
+        "title": "Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05969223",
+        "title": "Study to Assess the Safety and Efficacy of Subcutaneously Injected Risankizumab in Adult Participants With Genital or Scalp Psoriasis",
+        "status": "COMPLETED",
+        "updated": "2026-12-04",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Placebo for Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06486792",
+        "title": "Stroke Prevention In Ischemic Stroke With Covert Atrial Fibrillation",
+        "status": "RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT05683808",
+        "title": "Venous Thromboembolism Prevention in Outpatients With Glioma",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-04",
+        "sponsor": "University of Vermont Medical Center",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
         "id": "NCT06295159",
         "title": "Neoadjuvant and Adjuvant Anti-PD1 or Combinations for Locoregionally Advanced Melanoma",
         "status": "RECRUITING",
@@ -16223,6 +17607,96 @@ const feeds = {
           "Mounjaro": [
             "eloralintide and tirzepatide",
             "Tirzepatide"
+          ]
+        }
+      },
+      {
+        "id": "NCT07151586",
+        "title": "Testing Two Different Drugs (Sacituzumab-govitecan and Trastuzumab-deruxtecan) Combinations Prescribed in an Alterning Pattern to Patients With Metastatic or Locally Advanced Triple-negative Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-03",
+        "sponsor": "UNICANCER",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan / Trastuzumab Deruxtecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT05143229",
+        "title": "Alpelisib And Sacituzumab Govitecan For Treatment Of Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-03",
+        "sponsor": "University of Kansas Medical Center",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT03773965",
+        "title": "A Study of Baricitinib in Participants From 1 Year to Less Than 18 Years Old With Juvenile Idiopathic Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-12-03",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07973082",
+        "title": "Comparing Oral Apremilast and Oral Methotrexate for Efficacy and Safety in Pediatric Psoriasis",
+        "status": "COMPLETED",
+        "updated": "2026-12-03",
+        "sponsor": "University of Faisalabad",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07160686",
+        "title": "Apixaban to Prevent Venous Thromboembolism in Ambulatory Lung Cancer Patients Undergoing Systemic Anticancer Treatment",
+        "status": "RECRUITING",
+        "updated": "2026-12-03",
+        "sponsor": "University of Birmingham",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT05687448",
+        "title": "DIrect Oral Anticoagulation and Bioprothesis Aortic Valve",
+        "status": "RECRUITING",
+        "updated": "2026-12-03",
+        "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban 5 MG Oral Tablet"
           ]
         }
       },
@@ -16335,6 +17809,67 @@ const feeds = {
         }
       },
       {
+        "id": "NCT02764541",
+        "title": "Palbociclib and Endocrine Therapy for LObular Breast Cancer Preoperative Study (PELOPS)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-12-02",
+        "sponsor": "Dana-Farber Cancer Institute",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06243393",
+        "title": "Sacituzumab Govitecan in Metastatic Colorectal Cancer",
+        "status": "COMPLETED",
+        "updated": "2026-12-02",
+        "sponsor": "University Hospital Heidelberg",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT02523014",
+        "title": "Vismodegib, FAK Inhibitor GSK2256098, Capivasertib, and Abemaciclib in Treating Patients With Progressive Meningiomas",
+        "status": "RECRUITING",
+        "updated": "2026-12-02",
+        "sponsor": "Alliance for Clinical Trials in Oncology",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04545710",
+        "title": "Osimertinib and Abemaciclib in EGFR Mutant Non-Small Cell Lung Cancer After Osimertinib Resistance",
+        "status": "COMPLETED",
+        "updated": "2026-12-02",
+        "sponsor": "University of California, San Diego",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
         "id": "NCT03241186",
         "title": "Ipilimumab and Nivolumab as Adjuvant Treatment of Mucosal Melanoma",
         "status": "COMPLETED",
@@ -16380,6 +17915,89 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07965841",
+        "title": "A Continuation Study of Study Medicine Called Vepdegestrant for Participants Enrolled in Pfizer Sponsored Studies Earlier.",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-12-01",
+        "sponsor": "Pfizer",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Ibrance": [
+            "palbociclib"
+          ],
+          "Verzenios": [
+            "abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04720768",
+        "title": "Encorafenib, Binimetinib and Palbociclib in BRAF-mutant Metastatic Melanoma CELEBRATE",
+        "status": "COMPLETED",
+        "updated": "2026-12-01",
+        "sponsor": "Peter MacCallum Cancer Centre, Australia",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04802759",
+        "title": "A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in Participants With Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-12-01",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06167317",
+        "title": "Study of GS-0201 Alone and in Combination in Participants With Advanced Solid Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-12-01",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT03266783",
+        "title": "Comparison of Bleeding Risk Between Rivaroxaban and Apixaban for the Treatment of Acute Venous Thromboembolism",
+        "status": "COMPLETED",
+        "updated": "2026-12-01",
+        "sponsor": "Ottawa Hospital Research Institute",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
         "id": "NCT05584670",
         "title": "A First-in-human, Dose Escalation and Dose Expansion Study of SAR445877 in Adult Participants With Advanced Solid Tumors",
         "status": "RECRUITING",
@@ -16410,6 +18028,108 @@ const feeds = {
             "Evolocumab",
             "Evolocumab",
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06380751",
+        "title": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified), BRCA1, BRCA2, or PALB2m Advanced Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-30",
+        "sponsor": "AstraZeneca",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ],
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06687551",
+        "title": "JAK Inhibitor Dose TAPering Strategy Study",
+        "status": "RECRUITING",
+        "updated": "2026-11-30",
+        "sponsor": "University Hospital, Toulouse",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib 5 mg twice daily",
+            "Tofacitinib 5 mg twice daily"
+          ],
+          "Olumiant": [
+            "Baricitinib (LY3009104) 4 mg",
+            "Baricitinib (LY3009104) 4 mg"
+          ],
+          "Rinvoq": [
+            "Upadacitinib 15 MG",
+            "Upadacitinib 15 MG"
+          ]
+        }
+      },
+      {
+        "id": "NCT03964727",
+        "title": "Study of Sacituzumab Govitecan in Participants With Metastatic Solid Tumors",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-30",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT07905001",
+        "title": "A Phase 1/1b Study of PRT13722 in Participants With Advanced HR+/HER2- Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-30",
+        "sponsor": "Prelude Therapeutics Incorporated",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06624228",
+        "title": "A Study to Evaluate the Efficacy and Safety of Bimekizumab in Adult Study Participants With Active Psoriatic Arthritis",
+        "status": "COMPLETED",
+        "updated": "2026-11-30",
+        "sponsor": "UCB Biopharma SRL",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT04666454",
+        "title": "BROKEN-SWEDEHEART- Optimized Pharmacological Treatment for Broken Heart (Takotsubo) Syndrome.",
+        "status": "RECRUITING",
+        "updated": "2026-11-30",
+        "sponsor": "Vastra Gotaland Region",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban 5 mg Oral Tablet"
           ]
         }
       },
@@ -16500,6 +18220,66 @@ const feeds = {
         "matches": {
           "Mounjaro": [
             "Tirzepatide"
+          ]
+        }
+      },
+      {
+        "id": "NCT07683754",
+        "title": "T-DXd Based Therapy Followed by Endocrine Therapy Plus Dual HER2 Blockade in First-line HER2+/ HR+ Metastatic Breast Cancer and Retreatment With T-DXd",
+        "status": "RECRUITING",
+        "updated": "2026-11-27",
+        "sponsor": "Daiichi Sankyo",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04454437",
+        "title": "Study of Sacituzumab Govitecan in Chinese Patients With Metastatic Triple-negative Breast Cancer Who Received at Least Two Prior Treatments",
+        "status": "COMPLETED",
+        "updated": "2026-11-27",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT05119907",
+        "title": "Study of Sacituzumab Govitecan in Patients With Solid Tumor",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-27",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT06179303",
+        "title": "Functional Imaging in Prediction of Response to Abemaciclib for Advanced Hormone Receptor-Positive, HER2-Negative Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-27",
+        "sponsor": "University of Washington",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
           ]
         }
       },
@@ -16598,6 +18378,172 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06126276",
+        "title": "Testing the Use of Neratinib or the Combination of Neratinib and Palbociclib Targeted Treatment for HER2+ Solid Tumors (A ComboMATCH Treatment Trial)",
+        "status": "RECRUITING",
+        "updated": "2026-11-25",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-25",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03155620",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Pediatric Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphomas, or Histiocytic Disorders (The Pediatric MATCH Screening Trial)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT02664935",
+        "title": "National Lung Matrix Trial: Multi-drug Phase II Trial in Non-Small Cell Lung Cancer",
+        "status": "COMPLETED",
+        "updated": "2026-11-24",
+        "sponsor": "University of Birmingham",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT02159755",
+        "title": "Ibrutinib and Palbociclib in Treating Patients With Previously Treated Mantle Cell Lymphoma",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07957846",
+        "title": "Etanercept Combined With Tofacitinib for the Treatment of Persistent Inflammatory Refractory Rheumatoid Arthritis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "The Affiliated Hospital of Inner Mongolia Medical University",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04434040",
+        "title": "Atezolizumab + Sacituzumab Govitecan to Prevent Recurrence in TNBC (ASPRIA)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "Dana-Farber Cancer Institute",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT06963905",
+        "title": "Saci Nivo Rela for TNBC",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "Yale University",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07957313",
+        "title": "Baricitinib Prophylaxis for IEC-Associated Toxicities in Patients With Multiple Myeloma Receiving Commercial Cilta-Cel",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "Wake Forest University Health Sciences",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07543458",
+        "title": "Treatments for Moderate and Severe Dengue",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "Oxford University Clinical Research Unit, Vietnam",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05703685",
+        "title": "[18F]PF-06445974 to Image PDE4B in Major Depressive Disorder Using PET",
+        "status": "RECRUITING",
+        "updated": "2026-11-24",
+        "sponsor": "National Institute of Mental Health (NIMH)",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT06739122",
         "title": "A Study of Dulaglutide (LY2189265) 3.0 mg and 4.5 mg in Pediatric Participants With Type 2 Diabetes Mellitus (AWARD-PEDS PLUS)",
         "status": "RECRUITING",
@@ -16609,6 +18555,66 @@ const feeds = {
         "matches": {
           "Trulicity": [
             "Dulaglutide"
+          ]
+        }
+      },
+      {
+        "id": "NCT04563507",
+        "title": "Combined Immunotherapies in Metastatic ER+ Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-23",
+        "sponsor": "Weill Medical College of Cornell University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib 125mg"
+          ]
+        }
+      },
+      {
+        "id": "NCT07608796",
+        "title": "JAK Signaling in Depression and Cognition in Male Football Players",
+        "status": "RECRUITING",
+        "updated": "2026-11-23",
+        "sponsor": "Emory University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04088396",
+        "title": "A Study of Baricitinib (LY3009104) in Participants From 1 Year to Less Than 18 Years Old With Systemic Juvenile Idiopathic Arthritis (sJIA)",
+        "status": "COMPLETED",
+        "updated": "2026-11-23",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07018206",
+        "title": "Impact Of Upadacitinib On The Frequency Of Acute Recurrent Anterior Uveitis In Patients With Axial Spondyloarthritis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-23",
+        "sponsor": "CARE ARTHRITIS LTD.",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib 15 MG [Rinvoq]"
           ]
         }
       },
@@ -16629,6 +18635,55 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07061717",
+        "title": "Comparing Endocrine Therapy Combined With High-Dose Palbociclib and Hydroxychloroquine to Endocrine Therapy Combined With Standard-Dose Palbociclib for Hormone Receptor-Positive and HER2-Negative Advanced Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-20",
+        "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib 125mg qd (3 weeks of treatment followed by 1 week off) + Anastrozole 1mg qd / Letrozole 2.5mg qd / Exemestane 25mg qd",
+            "Palbociclib 125mg qd (3 weeks of treatment followed by 1 week off) + Anastrozole 1mg qd / Letrozole 2.5mg qd / Exemestane 25mg qd + Hydroxychloroquine 600mg bid",
+            "Palbociclib 200mg qd (3 weeks of treatment followed by 1 week off) + Anastrozole 1mg qd / Letrozole 2.5mg qd / Exemestane 25mg qd + Hydroxychloroquine 600mg bid"
+          ]
+        }
+      },
+      {
+        "id": "NCT05953350",
+        "title": "A Phase Ib/II Study Confirmed Inhibition of Autophagy Synergizes Anti-tumor Effect of High Dose CDK4/6i",
+        "status": "COMPLETED",
+        "updated": "2026-11-20",
+        "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "600mg bid dose of hydroxychloroquine combined with three predefined dose groups of palbociclib",
+            "RP2D dose of 600mg bid of hydroxychloroquine combined with palbociclib was selected for phase II clinical trial."
+          ]
+        }
+      },
+      {
+        "id": "NCT04175613",
+        "title": "A Long-term Extension Study of Apremilast (CC-10004) in Pediatric Subjects From 6 Through 17 Years of Age With Moderate to Severe Plaque Psoriasis",
+        "status": "TERMINATED",
+        "updated": "2026-11-20",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT07422285",
         "title": "Comparing the Extent to Which Two Evolocumab Drug Products Are Made Available in the Body After a Single Subcutaneous Dose",
         "status": "COMPLETED",
@@ -16641,6 +18696,238 @@ const feeds = {
           "Repatha": [
             "Evolocumab Drug Substance A",
             "Evolocumab Drug Substance B"
+          ]
+        }
+      },
+      {
+        "id": "NCT06760637",
+        "title": "Study of PF-07220060 With Letrozole in Adults With HR-positive HER2-negative Breast Cancer Who Have Not Received Anticancer Treatment for Advanced/Metastatic Disease",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-19",
+        "sponsor": "Pfizer",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "palbociclib"
+          ],
+          "Verzenios": [
+            "abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07947823",
+        "title": "ASTAR: Sacituzumab Govitecan For Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-19",
+        "sponsor": "Massachusetts General Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07674615",
+        "title": "IMMU-132 in TROP-2 Overexpressed Advanced and Relapsed Ovarian Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-19",
+        "sponsor": "Shanghai Gynecologic Oncology Group",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan monotherapy"
+          ]
+        }
+      },
+      {
+        "id": "NCT06868381",
+        "title": "A Trial of Baricitinib in Patients With Cardiac Sarcoidosis",
+        "status": "RECRUITING",
+        "updated": "2026-11-19",
+        "sponsor": "Stanford University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib (LY3009104) 4 mg"
+          ]
+        }
+      },
+      {
+        "id": "NCT04439201",
+        "title": "Testing Palbociclib (PD-0332991) as a Potential Targeted Treatment in Cancers With CCND1, 2, 3 Amplification (MATCH-Subprotocol Z1B)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-18",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06119490",
+        "title": "Evaluation of the Efficacy and Safety of Methylprednisolone Combined With the JAK Inhibitors in the Treatment of Toxic Epidermal Necrolysis",
+        "status": "COMPLETED",
+        "updated": "2026-11-18",
+        "sponsor": "Peng Zhang",
+        "phases": [
+          "EARLY_PHASE1"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04559230",
+        "title": "Sacituzumab Govitecan in Recurrent Glioblastoma",
+        "status": "RECRUITING",
+        "updated": "2026-11-18",
+        "sponsor": "The University of Texas Health Science Center at San Antonio",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT03939897",
+        "title": "Testing the Addition of Copanlisib to Usual Treatment (Fulvestrant and Abemaciclib) in Metastatic Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-18",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07237308",
+        "title": "BEACON-AA: Apixaban With or Without Clopidogrel in Stroke Patients With Atrial Fibrillation and Cerebral Atherosclerosis",
+        "status": "RECRUITING",
+        "updated": "2026-11-18",
+        "sponsor": "Yonsei University",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT07861932",
+        "title": "A Phase 1/2a Study of K-1728 in Advanced Solid Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-11-17",
+        "sponsor": "KymaThera, Inc.",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04750928",
+        "title": "Cyclin-Dependent Kinase (CDK)4/6 Inhibitor Abemaciclib for Neurofibromatosis Type I (NF1) Related Atypical Neurofibromas",
+        "status": "RECRUITING",
+        "updated": "2026-11-16",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07935317",
+        "title": "A Study of Tersolisib (LY4064809) and Abemaciclib With Hormone Therapies in Participants With PIK3CA-Mutated Early Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-13",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05696626",
+        "title": "Evaluation of Lasofoxifene Combined With Abemaciclib Compared With Fulvestrant Combined With Abemaciclib in Locally Advanced or Metastatic ER+/HER2- Breast Cancer With an ESR1 Mutation",
+        "status": "RECRUITING",
+        "updated": "2026-11-13",
+        "sponsor": "LeonaBio",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Lasofoxifene in combination with abemaciclib",
+            "Fulvestrant in combination with abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07209267",
+        "title": "Baricitinib Curative Repression of HIV-1",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-13",
+        "sponsor": "Emory University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib (LY3009104) 2 mg",
+            "Baricitinib (LY3009104) 4 mg"
+          ]
+        }
+      },
+      {
+        "id": "NCT05889182",
+        "title": "A Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib in Adult and Adolescent Participants With Moderate to Severe Hidradenitis Suppurativa Who Have Failed Anti-TNF Therapy",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-13",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
           ]
         }
       },
@@ -16672,6 +18959,143 @@ const feeds = {
         "matches": {
           "Humira": [
             "Adalimumab Biosimilars Injection"
+          ]
+        }
+      },
+      {
+        "id": "NCT04966481",
+        "title": "Palbociclib and Cetuximab Versus Cetuximab Monotherapy for Patients With CDKN2A-altered, HPV-unrelated Head and Neck Squamous Cell Carcinoma Who Experienced Disease Progression on a PD-1/L1 Inhibitor",
+        "status": "RECRUITING",
+        "updated": "2026-11-12",
+        "sponsor": "Washington University School of Medicine",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05935748",
+        "title": "Ph2 Study NKT2152 With Palbociclib & Sasanlimab in Subjects With Advanced Clear Cell Renal Cell Carcinoma (ccRcc)",
+        "status": "TERMINATED",
+        "updated": "2026-11-12",
+        "sponsor": "NiKang Therapeutics, Inc.",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Ibrance": [
+            "palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04546009",
+        "title": "A Study Evaluating the Efficacy and Safety of Giredestrant Combined With Palbociclib Compared With Letrozole Combined With Palbociclib in Participants With Estrogen Receptor-Positive, HER2-Negative Locally Advanced or Metastatic Breast Cancer (persevERA Breast Cancer)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-12",
+        "sponsor": "Hoffmann-La Roche",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04496960",
+        "title": "Safety of Tofacitinib, an Oral Janus Kinase Inhibitor, in Primary Sjogren's Syndrome",
+        "status": "COMPLETED",
+        "updated": "2026-11-12",
+        "sponsor": "National Institute of Dental and Craniofacial Research (NIDCR)",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07933536",
+        "title": "A Study to Assess Targeted Therapies for Treatment of Adults With Moderate to Severe Psoriasis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-12",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07670156",
+        "title": "Upadacitinib in Treatment of JAK/STAT Pathway Disorders With Activating Mutations",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-12",
+        "sponsor": "Lisa Satter",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03332797",
+        "title": "A Study of GDC-9545 Alone or in Combination With Palbociclib and/or Luteinizing Hormone-Releasing Hormone (LHRH) Agonist in Locally Advanced or Metastatic Estrogen Receptor-Positive Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-10",
+        "sponsor": "Genentech, Inc.",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Ibrance": [
+            "Palbociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05159245",
+        "title": "The Finnish National Study to Facilitate Patient Access to Targeted Anti-cancer Drugs",
+        "status": "RECRUITING",
+        "updated": "2026-11-10",
+        "sponsor": "Helsinki University Central Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07904754",
+        "title": "Platform Study of Targeted Therapies for Adults With Moderately to Severely Active Rheumatoid Arthritis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-11-10",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
           ]
         }
       },
@@ -16721,6 +19145,180 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07925866",
+        "title": "Tislelizumab Combined With Tofacitinib and Docetaxel for NSCLC After Failure of First-Line Immunotherapy",
+        "status": "RECRUITING",
+        "updated": "2026-11-09",
+        "sponsor": "Anhui Provincial Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib Citrate Tablets"
+          ]
+        }
+      },
+      {
+        "id": "NCT06865105",
+        "title": "Study of Targeted Therapies for the Treatment of Adult Participants With Active Psoriatic Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-11-09",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06169371",
+        "title": "Abemaciclib Dose Escalation to Maintain Intensity (ADE-MI)",
+        "status": "RECRUITING",
+        "updated": "2026-11-06",
+        "sponsor": "University of Illinois Chicago",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib",
+            "Abemaciclib",
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07015905",
+        "title": "REGN7508 Versus Apixaban and Enoxaparin for Thromboprophylaxis After Total Knee Arthroplasty in Adults",
+        "status": "RECRUITING",
+        "updated": "2026-11-06",
+        "sponsor": "Regeneron Pharmaceuticals",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT05056558",
+        "title": "Efficacy and Safety of Baricitinib in Patients With Moderate and Severe COVID-19",
+        "status": "WITHDRAWN",
+        "updated": "2026-11-05",
+        "sponsor": "Incepta Pharmaceuticals Ltd",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT02735707",
+        "title": "Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia",
+        "status": "RECRUITING",
+        "updated": "2026-11-04",
+        "sponsor": "UMC Utrecht",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir",
+            "Nirmatrelvir/ritonavir + remdesivir"
+          ],
+          "Olumiant": [
+            "Baricitinib"
+          ],
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT04633239",
+        "title": "Testing the Addition of Abemaciclib to Olaparib for Women With Recurrent Ovarian Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-04",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05723198",
+        "title": "A Study of Baricitinib (LY3009104) in Children From 6 Years to Less Than 18 Years of Age With Alopecia Areata",
+        "status": "RECRUITING",
+        "updated": "2026-11-04",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05767047",
+        "title": "A Study of Apremilast in Children With Oral Ulcers Associated With Beh\u00e7et's Disease or Juvenile Psoriatic Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-11-04",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07471139",
+        "title": "SWITCH: Apixaban vs Vitamin K in HM3",
+        "status": "RECRUITING",
+        "updated": "2026-11-04",
+        "sponsor": "Columbia University",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT05884320",
+        "title": "Phase II Trial of Sacituzumab Govitecan in Recurrent and/or Metastatic Secretory Gland Cancers",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-11-03",
+        "sponsor": "M.D. Anderson Cancer Center",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
         "id": "NCT02706704",
         "title": "Intravitreal Adalimumab Versus Subcutaneous Adalimumab in Non-infectious Uveitis",
         "status": "TERMINATED",
@@ -16751,6 +19349,141 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07281456",
+        "title": "Safety of Tofacitinib, an Oral Janus Kinase Inhibitor, in Primary Sjogren Disease",
+        "status": "RECRUITING",
+        "updated": "2026-11-02",
+        "sponsor": "National Institute of Dental and Craniofacial Research (NIDCR)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07112053",
+        "title": "A Vaccine (STEMVAC) With Standard Endocrine-Based Therapy or Chemotherapy for the Treatment of Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-11-02",
+        "sponsor": "University of Washington",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03979508",
+        "title": "Abemaciclib in Treating Patients With Surgically Resectable, Chemotherapy Resistant, Triple Negative Breast Cancer",
+        "status": "TERMINATED",
+        "updated": "2026-11-02",
+        "sponsor": "Mayo Clinic",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04488133",
+        "title": "A Study to Learn About the Effect of Nusinersen (BIIB058) Given as Injections to Children With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With Onasemnogene Abeparvovec (RESPOND)",
+        "status": "COMPLETED",
+        "updated": "2026-10-30",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT03994796",
+        "title": "Genetic Testing in Guiding Treatment for Patients With Brain Metastases",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-30",
+        "sponsor": "Alliance for Clinical Trials in Oncology",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06240351",
+        "title": "A Study to Evaluate the Safety and Efficacy of Baricitinib in the Treatment of Frontal Fibrosing Alopecia (FFA)",
+        "status": "COMPLETED",
+        "updated": "2026-10-30",
+        "sponsor": "University of Alabama at Birmingham",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib 4 MG Oral Tablet"
+          ]
+        }
+      },
+      {
+        "id": "NCT06158113",
+        "title": "Efficacy and Safety of Baricitinib in Oral Lichen Planus: a Proof-of-Concept Study",
+        "status": "COMPLETED",
+        "updated": "2026-10-30",
+        "sponsor": "University of North Carolina, Chapel Hill",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib 4 milligram Oral Tablet"
+          ]
+        }
+      },
+      {
+        "id": "NCT07029529",
+        "title": "Phase 2 Study of Apremilast in Women and Men With Alcohol Use Disorder",
+        "status": "RECRUITING",
+        "updated": "2026-10-30",
+        "sponsor": "Yale University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast 60mg"
+          ]
+        }
+      },
+      {
+        "id": "NCT07700446",
+        "title": "Efficacy of Upadacitinib Re-induction Therapy in Patients With Ulcerative Colitis Who Lost Response to 30 mg Maintenance Dose",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-29",
+        "sponsor": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
         "id": "NCT05641753",
         "title": "Cholesterol Lowering and Residual Risk in Diabetes, Type 1",
         "status": "RECRUITING",
@@ -16762,6 +19495,67 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab Cartridge"
+          ]
+        }
+      },
+      {
+        "id": "NCT06188520",
+        "title": "A First-in-human Dose Escalation and Expansion Study to Evaluate the Safety, and Tolerability of AZD8421 Alone or in Combination in Participants With Selected Advanced or Metastatic Solid Tumors",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-28",
+        "sponsor": "AstraZeneca",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06588738",
+        "title": "A Study in Patients With Moderate to Severe Plaque Psoriasis to Evaluate the Efficacy and Safety of ESK-001",
+        "status": "COMPLETED",
+        "updated": "2026-10-28",
+        "sponsor": "Alumis Inc",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT06586112",
+        "title": "A Study to Evaluate the Efficacy and Safety of ESK-001 in Patients With Moderate to Severe Plaque Psoriasis",
+        "status": "COMPLETED",
+        "updated": "2026-10-28",
+        "sponsor": "Alumis Inc",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT03671148",
+        "title": "A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis Including Those Who Have a History of Inadequate Response or Intolerance to Biologic Therapy(Ies)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-28",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
           ]
         }
       },
@@ -16782,6 +19576,53 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07706933",
+        "title": "Tolerability of Dalpiciclib vs. Abemaciclib/Ribociclib in Early HR+/HER2- Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-27",
+        "sponsor": "Henan Cancer Hospital",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Verzenios": [
+            "Abemaciclib/Ribociclib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07071519",
+        "title": "A Study to Learn More About How Risankizumab Works in Young Participants With Ulcerative Colitis",
+        "status": "RECRUITING",
+        "updated": "2026-10-27",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07896434",
+        "title": "A Study to Learn How Effective, Safe, and Tolerable Upadacitinib is for Young Participants With Non-segmental Vitiligo",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-27",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib",
+            "Placebo for Upadacitinib"
+          ]
+        }
+      },
+      {
         "id": "NCT05928039",
         "title": "PATHFINDER: Evaluating the Optimal First-Line Treatment Strategy for Moderate-to-Severely Active Ileal-dominant Crohn's Disease",
         "status": "RECRUITING",
@@ -16793,6 +19634,39 @@ const feeds = {
         "matches": {
           "Humira": [
             "TNFa Antagonist - Adalimumab"
+          ],
+          "Skyrizi": [
+            "Anti-IL12/23 or anti-IL23 - Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06095128",
+        "title": "A Study of Vedolizumab With Tofacitinib in Adults With Ulcerative Colitis (UC)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-26",
+        "sponsor": "Takeda",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06393972",
+        "title": "The Efficacy and Safety of Tofacitinib in Patients With Glucocorticoid Resistant ICIs-related Myocarditis",
+        "status": "COMPLETED",
+        "updated": "2026-10-26",
+        "sponsor": "Shanghai Zhongshan Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib 5 MG BID"
           ]
         }
       },
@@ -16808,6 +19682,248 @@ const feeds = {
         "matches": {
           "Humira": [
             "Adalimumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06088199",
+        "title": "A Study of Apremilast in Pediatric Participants in Children With Mild to Moderate Plaque Psoriasis",
+        "status": "COMPLETED",
+        "updated": "2026-10-23",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07872449",
+        "title": "Risankizumab for Refractory Perianal Fistulizing Crohn's Disease",
+        "status": "RECRUITING",
+        "updated": "2026-10-23",
+        "sponsor": "Yuki Horio",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06486441",
+        "title": "Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Participants With Endometrial Cancer After Platinum-Based Chemotherapy and Immunotherapy (ASCENT-GYN-01/GOG-3104/ENGOT-en26)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-22",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT02559856",
+        "title": "Comparison of Bleeding Risk Between Rivaroxaban and Apixaban: The Pilot Study",
+        "status": "COMPLETED",
+        "updated": "2026-10-21",
+        "sponsor": "Ottawa Hospital Research Institute",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT06801834",
+        "title": "Study of Sacituzumab Govitecan Versus Standard of Care in Participants With Previously Treated Extensive Stage Small Cell Lung Cancer",
+        "status": "RECRUITING",
+        "updated": "2026-10-20",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT06311214",
+        "title": "Personalized Antibody-Drug Conjugate Therapy Based on RNA and Protein Testing for the Treatment of Advanced or Metastatic Solid Tumors (The ADC MATCH Screening and Treatment Trial)",
+        "status": "RECRUITING",
+        "updated": "2026-10-20",
+        "sponsor": "National Cancer Institute (NCI)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT06548802",
+        "title": "Efficacy and Safety of Baricitinib in the Post-intracerebral Hemorrhage Pulmonary Injury",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-20",
+        "sponsor": "Tianjin Medical University General Hospital",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06381661",
+        "title": "Adaptive Platform Trial for Personnalisation of Sepsis Treatment in Children and Adults: a Multi-national, Treatable Traits-guided, Adaptive, Exploratory, Bayesian Basket Trial",
+        "status": "RECRUITING",
+        "updated": "2026-10-20",
+        "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04804553",
+        "title": "Apremilast Pediatric Study in Children With Active Juvenile Psoriatic Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-10-20",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07609654",
+        "title": "Oral Anticoagulation in Patients With Prior Deep Intracerebral Hemorrhage, Atrial Fibrillation, and Ischemic Stroke",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-20",
+        "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT07081763",
+        "title": "Immunotherapy With Baricitinib and Sirolimus, Alone and in Combination, for the Control of HIV-1 Replication After Antiretroviral Treatment Interruption",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-19",
+        "sponsor": "ANRS, Emerging Infectious Diseases",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib 2 MG"
+          ]
+        }
+      },
+      {
+        "id": "NCT06012240",
+        "title": "A Study to Evaluate the Safety and Effectiveness of Upadacitinib Tablets in Adult and Adolescent Participants With Severe Alopecia Areata",
+        "status": "RECRUITING",
+        "updated": "2026-10-19",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06332534",
+        "title": "Crohn's Disease: Efficacy, Safety, and Pharmacokinetics of Upadacitinib in Pediatric Subjects With Moderately to Severely Active Crohn's Disease",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-16",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06389136",
+        "title": "A Study of Upadacitinib in Adult Participants With Moderate-to-Severe Atopic Dermatitis and Inadequate Response to Dupilumab",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-16",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib 15mg Dose",
+            "Upadacitinib 30mg Dose"
+          ]
+        }
+      },
+      {
+        "id": "NCT06461897",
+        "title": "A Study to Assess Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Children From 2 to Less Than 12 Years of Age With Moderate to Severe Atopic Dermatitis",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-16",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07869615",
+        "title": "Comparison of DOACs and LMWH for Thromboprophylaxis After Total Knee Arthroplasty",
+        "status": "RECRUITING",
+        "updated": "2026-10-16",
+        "sponsor": "Military Hospital of Tunis",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
           ]
         }
       },
@@ -16842,6 +19958,37 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04468425",
+        "title": "Tofacitinib Citrate Topical Gel 3.2% FDA BA Bridging Study",
+        "status": "COMPLETED",
+        "updated": "2026-10-15",
+        "sponsor": "TWi Biotechnology, Inc.",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib Citrate"
+          ]
+        }
+      },
+      {
+        "id": "NCT04344717",
+        "title": "Pharmacokinetics of Apixaban in Patients With Short Bowel Syndrome Requiring Long Term Parenteral Nutrition",
+        "status": "COMPLETED",
+        "updated": "2026-10-15",
+        "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban single dose",
+            "Apixaban steady-state"
+          ]
+        }
+      },
+      {
         "id": "NCT07789964",
         "title": "A Study to Compare the Pharmacokinetics, Safety, Tolerability, and Immunogenicity of SB35 (Proposed Ixekizumab Biosimilar) to Taltz in Healthy Participants",
         "status": "RECRUITING",
@@ -16853,6 +20000,113 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07770646",
+        "title": "A Pragmatic Trial of Interleukin-17 Inhibition Versus Janus Kinase Inhibition After Tumor Necrosis Factor-alpha Inhibitor Failure in Axial Spondyloarthritis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-14",
+        "sponsor": "The University of Texas Health Science Center, Houston",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib (JAKi)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07393555",
+        "title": "Treatment for Advanced Non-small Cell Lung Cancer With Actionable Genomic Alterations After Targeted Treatment and Chemotherapy (An Expanded Lung-MAP Treatment Trial)",
+        "status": "RECRUITING",
+        "updated": "2026-10-13",
+        "sponsor": "SWOG Cancer Research Network",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT06133517",
+        "title": "PeRioperative Immunotherapy Combined With Sacituzumab Govitecan in Muscle Invasive blAdder Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-07",
+        "sponsor": "Fundaci\u00f3n para el Progreso de la Oncolog\u00eda en Cantabria",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07299409",
+        "title": "First-Line Sacituzumab Govitecan in Advanced Untreated Triple-Negative Breast Cancer Patients.",
+        "status": "RECRUITING",
+        "updated": "2026-10-06",
+        "sponsor": "Nathalie Levasseur",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07588568",
+        "title": "A Trial of Upadacitinib for Non-responsive Eosinophilic Esophagitis",
+        "status": "RECRUITING",
+        "updated": "2026-10-06",
+        "sponsor": "University of North Carolina, Chapel Hill",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib 30mg Dose"
+          ]
+        }
+      },
+      {
+        "id": "NCT06928272",
+        "title": "Long Covid (LC)-REVITALIZE - A Long Covid Repurposed Drug Study",
+        "status": "RECRUITING",
+        "updated": "2026-10-06",
+        "sponsor": "Douglas D. Fraser",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib",
+            "Placebo for upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03681275",
+        "title": "Janus Kinase Inhibition to Prevent Ventilator-induced Diaphragm Dysfunction",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-05",
+        "sponsor": "Stanford University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib 10 MG [Xeljanz]",
+            "Placebo to match Tofacitinib"
           ]
         }
       },
@@ -16873,6 +20127,141 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07047144",
+        "title": "A Study to Evaluate How Apitegromab Works in Subjects Who Are Less Than 2 Years Old and Have Spinal Muscular Atrophy",
+        "status": "RECRUITING",
+        "updated": "2026-10-02",
+        "sponsor": "Scholar Rock, Inc.",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT07853612",
+        "title": "Effect of Two Weeks of Low-Dose Apixaban on Platelet Reactivity in Patients With Stable Coronary Artery Disease on Dual Antiplatelet Therapy (Aspirin and Clopidogrel)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-10-02",
+        "sponsor": "The University of The West Indies",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT06817889",
+        "title": "Remdesivir for the Treatment of Upper Respiratory Tract Infection Due to RSV in Immunocompromised Individuals",
+        "status": "RECRUITING",
+        "updated": "2026-10-01",
+        "sponsor": "Fred Hutchinson Cancer Center",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT05565560",
+        "title": "A Study to Assess the Efficacy and Safety of Apremilast in Japanese Pediatric Participants With Moderate to Severe Plaque Psoriasis",
+        "status": "COMPLETED",
+        "updated": "2026-10-01",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07492251",
+        "title": "Upadacitinib in Adult Patients With Erosive Mucosal Lichen Planus and Lichen Planopilaris: a Prospective Multicenter Randomized Placebo-controlled Study.",
+        "status": "RECRUITING",
+        "updated": "2026-10-01",
+        "sponsor": "Centre Hospitalier Universitaire de Nice",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07852637",
+        "title": "Edoxaban Versus Apixaban in Cancer-Associated Venous Thromboembolism",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-10-01",
+        "sponsor": "Samsung Medical Center",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT04642430",
+        "title": "COmparison of Bleeding Risk Between Rivaroxaban and Apixaban in Patients With Atrial Fibrillation",
+        "status": "RECRUITING",
+        "updated": "2026-10-01",
+        "sponsor": "Ottawa Hospital Research Institute",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT07850843",
+        "title": "Apremilast Added to Antihistamines in Chronic Urticaria",
+        "status": "ENROLLING_BY_INVITATION",
+        "updated": "2026-09-30",
+        "sponsor": "Rashid Latif Medical College",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07846696",
+        "title": "An Open Label Individual Patient (OLIP)-02 Study of Nusinersen (BIIB058)",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-09-29",
+        "sponsor": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen Injectable Product"
+          ]
+        }
+      },
+      {
         "id": "NCT03895203",
         "title": "A Study to Test the Efficacy and Safety of Bimekizumab in the Treatment of Subjects With Active Psoriatic Arthritis",
         "status": "COMPLETED",
@@ -16884,6 +20273,103 @@ const feeds = {
         "matches": {
           "Humira": [
             "Adalimumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07843693",
+        "title": "A Study to Evaluate the Safety and Pharmacokinetics of Multiple Doses Upadacitinib, Tofacitinib, and Baricitinib in Healthy Adult Volunteers",
+        "status": "RECRUITING",
+        "updated": "2026-09-28",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ],
+          "Olumiant": [
+            "Baricitinib"
+          ],
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06551844",
+        "title": "Adaptive Dengue Antiviral Platform Trial",
+        "status": "RECRUITING",
+        "updated": "2026-09-28",
+        "sponsor": "Oxford University Clinical Research Unit, Vietnam",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir 100mg"
+          ]
+        }
+      },
+      {
+        "id": "NCT05867251",
+        "title": "Study of AVZO-021 in Patients With Advanced Solid Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-09-28",
+        "sponsor": "Avenzo Therapeutics, Inc.",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT05327530",
+        "title": "A Study of the Safety and Efficacy of Various Combinations of Avelumab as Therapy in Locally Advanced or Metastatic Urothelial Carcinoma (JAVELIN Bladder Medley)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-09-28",
+        "sponsor": "EMD Serono Research & Development Institute, Inc.",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT07003997",
+        "title": "JAK Signaling in Depression",
+        "status": "RECRUITING",
+        "updated": "2026-09-28",
+        "sponsor": "Emory University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07843732",
+        "title": "Baricitinib for Central Centrifugal Cicatricial Alopecia in Adults of African Descent",
+        "status": "COMPLETED",
+        "updated": "2026-09-28",
+        "sponsor": "Raven Clinical Research",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
           ]
         }
       },
@@ -16903,6 +20389,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06020144",
+        "title": "A Phase 3 Study Comparing TLL-018 to Tofacitinib in RA Subjects With Inadequate Response or Intolerance to bDMARDs",
+        "status": "COMPLETED",
+        "updated": "2026-09-25",
+        "sponsor": "Hangzhou Highlightll Pharmaceutical Co., Ltd",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07313072",
+        "title": "Topical Use of 2% Tofacitinib for Nail Psoriasis: an Exploratory Clinical Study",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-09-25",
+        "sponsor": "Hexsel Dermatology Clinic",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Topical 2% Tofacitinib"
+          ]
+        }
+      },
+      {
         "id": "NCT07663526",
         "title": "Treatment of Chinese Adult Subjects With Moderate to Severe Crohn's Disease With Tabellvi\u00ae",
         "status": "RECRUITING",
@@ -16914,6 +20430,51 @@ const feeds = {
         "matches": {
           "Humira": [
             "TyboWe\u00ae Adalimumab Injection"
+          ]
+        }
+      },
+      {
+        "id": "NCT07838779",
+        "title": "An OLIP Study (Open Label Individual Patient) of Nusinersen in a Participant With Spinal Muscular Atrophy Who Previously Participated in an Investigational Study With Nusinersen",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-09-24",
+        "sponsor": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen Injectable Product"
+          ]
+        }
+      },
+      {
+        "id": "NCT07502339",
+        "title": "Upadacitinib in Patients Hospitalized With Acute Severe Ulcerative Colitis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-09-24",
+        "sponsor": "University of California, San Francisco",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06650501",
+        "title": "Dabigatran vs. Oral Anti-Xa Inhibitors in S. Aureus Bacteremia",
+        "status": "RECRUITING",
+        "updated": "2026-09-24",
+        "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
           ]
         }
       },
@@ -16948,6 +20509,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06953726",
+        "title": "Comparing the Safety and Efficacy of Apixaban and Rivaroxaban",
+        "status": "RECRUITING",
+        "updated": "2026-09-23",
+        "sponsor": "VA Office of Research and Development",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
         "id": "NCT07834398",
         "title": "Weekly GLP-1 Receptor Agonists in Obese Individuals Without Diabetes",
         "status": "COMPLETED",
@@ -16974,6 +20550,9 @@ const feeds = {
         "matches": {
           "Humira": [
             "Adalimumab"
+          ],
+          "Olumiant": [
+            "Baricitinib"
           ]
         }
       },
@@ -16993,6 +20572,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06329869",
+        "title": "Sacituzumab Govitecan for Advanced Esophageal Squamous Cell Carcinoma",
+        "status": "RECRUITING",
+        "updated": "2026-09-21",
+        "sponsor": "National Taiwan University Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT06474182",
+        "title": "Comparison of the Effects of Apixaban on Thrombin Generation in Patients With de Novo Multiple Myeloma",
+        "status": "RECRUITING",
+        "updated": "2026-09-21",
+        "sponsor": "Centre Hospitalier Universitaire de Saint Etienne",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
         "id": "NCT05313620",
         "title": "Effect of Tofacitinib on Coagulation and Platelet Function, and Its Role in Thromboembolic Events",
         "status": "COMPLETED",
@@ -17004,6 +20613,70 @@ const feeds = {
         "matches": {
           "Humira": [
             "Infliximab Adalimumab y Golimumab"
+          ],
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07827469",
+        "title": "Tofacitinib in the Treatment of IgG4 Related Diseases",
+        "status": "COMPLETED",
+        "updated": "2026-09-18",
+        "sponsor": "Peking University People's Hospital",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib 5mg Oral Tablet"
+          ]
+        }
+      },
+      {
+        "id": "NCT07825753",
+        "title": "Protein-Matched ADC or PDC Umbrella Trial in Advanced Pancreatic and Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-09-17",
+        "sponsor": "Fudan University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT06235216",
+        "title": "Sacituzumab govitEcan in THYroid Cancers",
+        "status": "RECRUITING",
+        "updated": "2026-09-16",
+        "sponsor": "Grupo Espanol de Tumores Neuroendocrinos",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan"
+          ]
+        }
+      },
+      {
+        "id": "NCT07535645",
+        "title": "Baricitinib for Post-HSCT Persistent Thrombocytopenia",
+        "status": "RECRUITING",
+        "updated": "2026-09-16",
+        "sponsor": "Peking University People's Hospital",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
           ]
         }
       },
@@ -17039,6 +20712,81 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05609630",
+        "title": "Study of Oral Upadacitinib and Subcutaneous/Intravenous Tocilizumab to Evaluate Change in Disease Activity, Adverse Events and How Drug Moves Through the Body of Pediatric and Adolescent Participants With Active Systemic Juvenile Idiopathic Arthritis.",
+        "status": "RECRUITING",
+        "updated": "2026-09-15",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05186974",
+        "title": "Study of Sacituzumab Govitecan Combinations in First-line Treatment of Participants With Advanced or Metastatic Non-Small-Cell Lung Cancer (NSCLC)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-09-11",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy (SG)"
+          ]
+        }
+      },
+      {
+        "id": "NCT06248515",
+        "title": "A Phase II Trial of Sacituzumab Govitecan in Patients With Advanced Thymic Epithelial Tumors",
+        "status": "RECRUITING",
+        "updated": "2026-09-11",
+        "sponsor": "Georgetown University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT03747939",
+        "title": "Efficacy, Safety, and Tolerability Study of Apremilast to Treat Early Oligoarticular Psoriatic Arthritis.",
+        "status": "COMPLETED",
+        "updated": "2026-09-11",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast (CC-10004)"
+          ]
+        }
+      },
+      {
+        "id": "NCT04908189",
+        "title": "A Study to Determine the Efficacy and Safety of Deucravacitinib Compared With Placebo in Participants With Active Psoriatic Arthritis (PsA) Who Are Na\u00efve to Biologic Disease Modifying Anti-rheumatic Drugs or Had Previously Received TNF\u03b1 Inhibitor Treatment",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-09-11",
+        "sponsor": "Bristol-Myers Squibb",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT07564505",
         "title": "A Clinical Trial of Taibowei\u00ae Adalimumab Injection in the Treatment of Chinese Pediatric Patients With Moderately to Severely Active Crohn's Disease",
         "status": "RECRUITING",
@@ -17069,6 +20817,81 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05858515",
+        "title": "REVERSE-Long COVID-19 With Baricitinib Study",
+        "status": "WITHDRAWN",
+        "updated": "2026-09-09",
+        "sponsor": "Vanderbilt University Medical Center",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib 4 MG"
+          ]
+        }
+      },
+      {
+        "id": "NCT06372483",
+        "title": "Single Dose Trial of VMX-C001 in Healthy Subjects With and Without FXa Direct Oral Anticoagulant",
+        "status": "COMPLETED",
+        "updated": "2026-09-09",
+        "sponsor": "VarmX B.V.",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban 5 mg Oral Tablet"
+          ]
+        }
+      },
+      {
+        "id": "NCT05484557",
+        "title": "Prevention of Thromboembolism Using Apixaban vs Enoxaparin Following Spinal Cord Injury",
+        "status": "RECRUITING",
+        "updated": "2026-09-09",
+        "sponsor": "Loewenstein Hospital",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Eliquis": [
+            "Apixaban"
+          ]
+        }
+      },
+      {
+        "id": "NCT06172361",
+        "title": "Induction and Tapering Therapy With Tofacitinib and Glucocorticoid in Patients With Polymyalgia Rheumatica",
+        "status": "COMPLETED",
+        "updated": "2026-09-08",
+        "sponsor": "Zhejiang University",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Prednisone+Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07398651",
+        "title": "Apremilast and Adalimumab in Psoriatic Arthritis Patients",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-09-08",
+        "sponsor": "Tanta University",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT06851962",
         "title": "Impact of Pharmacogenetic-Guided Treatment on Type 2 Diabetes.",
         "status": "COMPLETED",
@@ -17080,6 +20903,127 @@ const feeds = {
         "matches": {
           "Trulicity": [
             "Dulaglutide"
+          ]
+        }
+      },
+      {
+        "id": "NCT05662228",
+        "title": "Therapies for Down Syndrome Regression Disorder",
+        "status": "COMPLETED",
+        "updated": "2026-09-03",
+        "sponsor": "University of Colorado, Denver",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07598643",
+        "title": "Modulation of the Immune System in Down Syndrome for Improved Outcomes and Neurodevelopment - 1",
+        "status": "RECRUITING",
+        "updated": "2026-09-03",
+        "sponsor": "University of Colorado, Denver",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib Oral Solution"
+          ]
+        }
+      },
+      {
+        "id": "NCT06555419",
+        "title": "A Study to Find Out How Nusinersen is Processed in the Body When Given Through the ThecaFlex DRx\u2122 System in Adult and Pediatric Participants With Spinal Muscular Atrophy (PIERRE-PK)",
+        "status": "RECRUITING",
+        "updated": "2026-09-03",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT07406035",
+        "title": "A Clinical Trial of TQH3906 Capsules in the Treatment of Active Psoriatic Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-09-02",
+        "sponsor": "Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib Citrate Tablet 5 mg"
+          ]
+        }
+      },
+      {
+        "id": "NCT03547973",
+        "title": "Study of Sacituzumab Govitecan in Participants With Urothelial Cancer That Cannot Be Removed or Has Spread",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-09-01",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab Govitecan-hziy"
+          ]
+        }
+      },
+      {
+        "id": "NCT06100744",
+        "title": "A Study to Assess Adverse Events, Change in Disease Activity, and How the Drug Moves Through the Body in Children With Juvenile Psoriatic Arthritis (jPsA) Receiving Subcutaneously Injected Risankizumab or Adalimumab",
+        "status": "RECRUITING",
+        "updated": "2026-09-01",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07788222",
+        "title": "Sacituzumab Govitecan and Q901 in Advanced TNBC",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-08-26",
+        "sponsor": "Yonsei University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Trodelvy": [
+            "Sacituzumab govitecan and Q901"
+          ]
+        }
+      },
+      {
+        "id": "NCT07279688",
+        "title": "Justification And Evaluation of Baricitinib Plus Corticosteroids Versus corticosteroiDs Alone in pOlymyalgia RhEumatica",
+        "status": "RECRUITING",
+        "updated": "2026-08-26",
+        "sponsor": "University Hospital, Brest",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib 4 MG Oral Tablet",
+            "Baricitinib 2 MG Oral Tablet"
           ]
         }
       },
@@ -17099,6 +21043,71 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05959759",
+        "title": "Dimethyl Fumarate Treatment for Intracranial Unruptured Aneurysms.",
+        "status": "COMPLETED",
+        "updated": "2026-08-20",
+        "sponsor": "Beijing Tiantan Hospital",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT07773623",
+        "title": "An Interventional Study of Upadacitinib Extended-Release Tablets in Patients With Refractory Uveitis",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-08-19",
+        "sponsor": "Tianjin Medical University",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib Extended-Release Tablets"
+          ]
+        }
+      },
+      {
+        "id": "NCT03105102",
+        "title": "A Study of the Efficacy and Safety of Risankizumab in Participants With Crohn's Disease",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-08-14",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Placebo for Risankizumab SC",
+            "Risankizumab IV",
+            "Placebo for Risankizumab IV",
+            "Risankizumab SC",
+            "Risankizumab On-Body Injector (OBI)"
+          ]
+        }
+      },
+      {
+        "id": "NCT05814627",
+        "title": "Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib Compared to Subcutaneous Adalimumab in Adult Participants With Moderate to Severe Rheumatoid Arthritis",
+        "status": "COMPLETED",
+        "updated": "2026-08-14",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib",
+            "Upadacitinib Matching Placebo"
+          ]
+        }
+      },
+      {
         "id": "NCT04527380",
         "title": "A Study of Ixekizumab (LY2439821) in Children With Juvenile Idiopathic Arthritis Categories of Enthesitis-related Arthritis (Including Juvenile Onset Ankylosing Spondylitis) and Juvenile Psoriatic Arthritis",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -17110,6 +21119,175 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05792462",
+        "title": "Efficacy and Safety of Baricitinib in Neuromyelitis Optica Spectrum Disorders",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-08-11",
+        "sponsor": "Tianjin Medical University General Hospital",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05074420",
+        "title": "A Study of Baricitinib (LY3009104) in Children With COVID-19",
+        "status": "TERMINATED",
+        "updated": "2026-08-11",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05867329",
+        "title": "Feasibility Pilot Sequential Multiple Assignment Randomized Trial (SMART) for Acute Severe Ulcerative Colitis",
+        "status": "RECRUITING",
+        "updated": "2026-08-11",
+        "sponsor": "Berinstein, Jeffrey",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib Extended Release Oral Tablet"
+          ]
+        }
+      },
+      {
+        "id": "NCT03952559",
+        "title": "A Study of Baricitinib (LY3009104) in Children and Adolescents With Atopic Dermatitis",
+        "status": "COMPLETED",
+        "updated": "2026-08-05",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06880744",
+        "title": "A Study to Assess the Change in Disease Activity in Adult Participants With Moderate to Severe Ulcerative Colitis Treated With Risankizumab Compared to Vedolizumab",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-08-04",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07425899",
+        "title": "A Phase 1 Study of the Safety and How the Body Processes ABBV-722 and Upadacitinib After Multiple Oral Doses in Healthy Adult Participants",
+        "status": "COMPLETED",
+        "updated": "2026-08-04",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Rinvoq": [
+            "Upadacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT04624230",
+        "title": "Evaluation of Oral Tofacitinib in Children Aged 2 to 17 Years Old Suffering From Moderate to Severe Ulcerative Colitis",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-08-03",
+        "sponsor": "Pfizer",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07530367",
+        "title": "Tofacitinib Plus Imatinib in Moderate-to-Severe Palmoplantar Pustulosis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-08-03",
+        "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib",
+            "tofacitinib Placebo"
+          ]
+        }
+      },
+      {
+        "id": "NCT07712731",
+        "title": "HPP737 in Adult Patients With Plaque Psoriasis",
+        "status": "COMPLETED",
+        "updated": "2026-08-03",
+        "sponsor": "Newsoara Biopharma Co., Ltd.",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast",
+            "Placebo matching Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07548996",
+        "title": "Open-Label Study of Dimethyl Fumarate in Adults With Type 1 Diabetes",
+        "status": "RECRUITING",
+        "updated": "2026-07-21",
+        "sponsor": "Nanjing Medical University",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate Enteric-coated Capsules"
+          ]
+        }
+      },
+      {
+        "id": "NCT07708480",
+        "title": "Comparative Efficacy of Apremilast and Acitretin in Moderate-to-Severe Hidradenitis Suppurativa",
+        "status": "COMPLETED",
+        "updated": "2026-07-16",
+        "sponsor": "Hayat Abad Medical Complex, Peshawar",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
           ]
         }
       },
@@ -17129,6 +21307,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06698822",
+        "title": "A Phase 2 Trial to Assess Safety and Efficacy of Tofacitinib 2% Cream in the Treatment of Cutaneous T-cell Lymphoma (CTCL), Stages IA, IB, and IIA",
+        "status": "RECRUITING",
+        "updated": "2026-07-13",
+        "sponsor": "M.D. Anderson Cancer Center",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "tofacitinib 2% cream"
+          ]
+        }
+      },
+      {
+        "id": "NCT04086745",
+        "title": "A Study of Baricitinib in Participants With Rheumatoid Arthritis",
+        "status": "COMPLETED",
+        "updated": "2026-07-10",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
         "id": "NCT07138898",
         "title": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty",
         "status": "RECRUITING",
@@ -17140,6 +21348,12 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ],
+          "Xeljanz": [
+            "Tofacitinib"
+          ],
+          "Skyrizi": [
+            "Risankizumab"
           ]
         }
       },
@@ -17159,6 +21373,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04315948",
+        "title": "Trial of Treatments for COVID-19 in Hospitalized Adults",
+        "status": "COMPLETED",
+        "updated": "2026-07-08",
+        "sponsor": "Institut National de la Sant\u00e9 Et de la Recherche M\u00e9dicale, France",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
         "id": "NCT07677891",
         "title": "Phase II Study of Switching From Dulaglutide to PG-102(MG12) in Type 2 Diabetes Mellitus",
         "status": "NOT_YET_RECRUITING",
@@ -17170,6 +21399,53 @@ const feeds = {
         "matches": {
           "Trulicity": [
             "Dulaglutide"
+          ]
+        }
+      },
+      {
+        "id": "NCT07466550",
+        "title": "A Study to Assess How Intravenous and Subcutaneous Administrations of Risankizumab Moves Through the Body of Healthy Adult Participants",
+        "status": "RECRUITING",
+        "updated": "2026-07-01",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05189106",
+        "title": "Neurodegenerative Alzheimer's Disease and Amyotrophic Lateral Sclerosis (NADALS) Basket Trial",
+        "status": "COMPLETED",
+        "updated": "2026-06-30",
+        "sponsor": "Massachusetts General Hospital",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05326464",
+        "title": "Tofacitinib in Recurrent GBM Patients",
+        "status": "COMPLETED",
+        "updated": "2026-06-29",
+        "sponsor": "University of Texas Southwestern Medical Center",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib 10mg"
           ]
         }
       },
@@ -17189,6 +21465,51 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07669675",
+        "title": "TPO-RA Plus Baricitinib vs. TPO-RA for ITP",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-06-25",
+        "sponsor": "Peking University People's Hospital",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT03915964",
+        "title": "A Study of Baricitinib (LY3009104) in Participants With Rheumatoid Arthritis",
+        "status": "COMPLETED",
+        "updated": "2026-06-24",
+        "sponsor": "Eli Lilly and Company",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07189325",
+        "title": "A Prospective Randomized Non-inferiority Trial Comparing Anti-CD20 Maintenance Versus De-Escalation Strategy In Relapsing-Remitting Multiple Sclerosis",
+        "status": "RECRUITING",
+        "updated": "2026-06-23",
+        "sponsor": "University Hospital, Montpellier",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Platform therapies (Dimethyl Fumarate, Teriflunomide, Glatiramer Acetate, Beta-interferons)"
+          ]
+        }
+      },
+      {
         "id": "NCT06588283",
         "title": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Moderate-to-Severe Plaque Psoriasis and Obesity or Overweight",
         "status": "COMPLETED",
@@ -17200,6 +21521,85 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT03414502",
+        "title": "Treatment of Rheumatoid Arthritis With DMARDs: Predictors of Response",
+        "status": "RECRUITING",
+        "updated": "2026-06-17",
+        "sponsor": "University of Nebraska",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ],
+          "Olumiant": [
+            "Baricitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT06513533",
+        "title": "Dimethyl Fumarate in Adrenomyeloneuropathy",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-06-17",
+        "sponsor": "Pujol, Aurora, M.D.",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT07645430",
+        "title": "Assessment of Interleukin-15 and Interferon Gamma in Alopecia Areata Before and After Baricitinib.",
+        "status": "COMPLETED",
+        "updated": "2026-06-12",
+        "sponsor": "Benha University",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib 4 MG Oral Tablet"
+          ]
+        }
+      },
+      {
+        "id": "NCT04822584",
+        "title": "Evaluation of Effect and Tolerance of the Association of Baricitinib and Phototherapy Versus Phototherapy in Adults With Progressive Vitiligo",
+        "status": "COMPLETED",
+        "updated": "2026-06-12",
+        "sponsor": "University Hospital, Bordeaux",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Olumiant": [
+            "Baricitinib Oral Product"
+          ]
+        }
+      },
+      {
+        "id": "NCT07636057",
+        "title": "Comparison of Effectiveness and Safety of Tofacitinib Versus Upadacitinib as Add-on to Methotrexate in Rheumatoid Arthritis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-06-09",
+        "sponsor": "Sheikh Zayed Federal Postgraduate Medical Institute",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "JAK inhibitor(tofacitinib/upadacitinib) as advised by the rheumatologist as add on to 25 mg methotrexate"
           ]
         }
       },
@@ -17231,6 +21631,61 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ],
+          "Xeljanz": [
+            "Tofacitinib"
+          ],
+          "Otezla": [
+            "Apremilast"
+          ],
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT05875714",
+        "title": "Apremilast for Erythema Multiforme",
+        "status": "COMPLETED",
+        "updated": "2026-06-03",
+        "sponsor": "Robert Micheletti",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT04746183",
+        "title": "AGILE (Early Phase Platform Trial for COVID-19)",
+        "status": "RECRUITING",
+        "updated": "2026-06-01",
+        "sponsor": "University of Liverpool",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "ALG-097558 and Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04630652",
+        "title": "Risankizumab Long-term Remission Study",
+        "status": "COMPLETED",
+        "updated": "2026-05-27",
+        "sponsor": "Jaehwan Kim",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab-Rzaa"
           ]
         }
       },
@@ -17250,6 +21705,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05067790",
+        "title": "A Study to Learn About the Effect of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With Risdiplam (ASCEND)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-05-22",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT02283853",
+        "title": "Phase 3 Efficacy and Safety Study of BG00012 in Pediatric Participants With Relapsing-Remitting Multiple Sclerosis (RRMS)",
+        "status": "COMPLETED",
+        "updated": "2026-05-19",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "dimethyl fumarate"
+          ]
+        }
+      },
+      {
         "id": "NCT04731272",
         "title": "GLP-1 Agonist Therapy in Cystic Fibrosis-Related Glucose Intolerance",
         "status": "RECRUITING",
@@ -17261,6 +21746,21 @@ const feeds = {
         "matches": {
           "Trulicity": [
             "Dulaglutide 0.75Mg/0.5Ml Inj Pen"
+          ]
+        }
+      },
+      {
+        "id": "NCT07432386",
+        "title": "Methotrexate Versus Apremilast for Pruritus in Psoriasis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-05-15",
+        "sponsor": "Zarmeen Khawar",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
           ]
         }
       },
@@ -17277,6 +21777,52 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06301373",
+        "title": "Methotrexate Combined With Tofacitinib in Rheumatoid Arthritis",
+        "status": "RECRUITING",
+        "updated": "2026-05-12",
+        "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Methotrexate Combined With Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT07581418",
+        "title": "Comparison of Methotrexate and Tofacitinib in Chronic Plaque Psoriasis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-05-12",
+        "sponsor": "Pak Emirates Military Hospital",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
+        "id": "NCT05104723",
+        "title": "Safety and Efficacy of Tofacitinib for Chronic Granulomatous Disease With Inflammatory Complications",
+        "status": "COMPLETED",
+        "updated": "2026-05-07",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "XELJANZ (tofacitinib)"
           ]
         }
       },
@@ -17341,6 +21887,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07325266",
+        "title": "Human Laboratory Study of Apremilast for Alcohol Use Disorder",
+        "status": "RECRUITING",
+        "updated": "2026-05-01",
+        "sponsor": "National Institute on Alcohol Abuse and Alcoholism (NIAAA)",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07547930",
+        "title": "Tofacitinib for Glucocorticoid-Resistant Moderate-to-Severe Thyroid Eye Disease",
+        "status": "RECRUITING",
+        "updated": "2026-04-29",
+        "sponsor": "The First Affiliated Hospital of Xiamen University",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib"
+          ]
+        }
+      },
+      {
         "id": "NCT03829046",
         "title": "The Effects of Evolocumab in Patients With Diabetes and Atherosclerotic Vascular Disease",
         "status": "COMPLETED",
@@ -17352,6 +21928,21 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07554820",
+        "title": "Major Adverse Cardiovascular Events (MACE) in Rheumatoid Arthritis Patient With Moderate to Severe Disease Activity Treated With Tofacitinib and Statins vs TNF Inhibitors: TOFSTAT CLINICAL TRIAL",
+        "status": "RECRUITING",
+        "updated": "2026-04-28",
+        "sponsor": "Shaikh Zayed Hospital, Lahore",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Xeljanz": [
+            "Tofacitinib 5 MG"
           ]
         }
       },
@@ -17386,6 +21977,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04381936",
+        "title": "Randomised Evaluation of COVID-19 Therapy",
+        "status": "RECRUITING",
+        "updated": "2026-04-21",
+        "sponsor": "University of Oxford",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl fumarate"
+          ]
+        }
+      },
+      {
         "id": "NCT06081153",
         "title": "Mechanistic Clinical Trial of PCSK9 Inhibition for AAA",
         "status": "NOT_YET_RECRUITING",
@@ -17397,6 +22003,21 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT06346288",
+        "title": "A Study to Assess the Concentrations of Risankizumab in the Breast Milk of Adult Lactating Women With Inflammatory Bowel Disease",
+        "status": "COMPLETED",
+        "updated": "2026-04-20",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
           ]
         }
       },
@@ -17416,6 +22037,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06333860",
+        "title": "A Study to Learn How Safe and Effective Risankizumab is When Compared to Deucravacitinib to Treat Participants With Moderate Plaque Psoriasis and Who Need to Try Systemic Treatment (Works Throughout the Whole Body)",
+        "status": "COMPLETED",
+        "updated": "2026-04-15",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
         "id": "NCT04951856",
         "title": "Evolocumab or Normal Strategies to Reach LDL Objectives in Acute Myocardial Infarction Upbound to PCI",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -17427,6 +22063,22 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab 140 MG/ML"
+          ]
+        }
+      },
+      {
+        "id": "NCT04524611",
+        "title": "Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adult Participants With Moderate to Severe Crohn's Disease (CD)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-04-13",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
           ]
         }
       },
@@ -17461,6 +22113,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT03036995",
+        "title": "Repigmentation Using Apremilast and Phototherapy In Diffuse VITILIGO",
+        "status": "COMPLETED",
+        "updated": "2026-03-24",
+        "sponsor": "Centre Hospitalier Universitaire de Nice",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT04340076",
         "title": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis",
         "status": "COMPLETED",
@@ -17472,6 +22139,42 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ],
+          "Skyrizi": [
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT04488081",
+        "title": "I-SPY COVID-19 TRIAL: An Adaptive Platform Trial for Critically Ill Patients",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-03-16",
+        "sponsor": "QuantumLeap Healthcare Collaborative",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ],
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT07258394",
+        "title": "Clinical Study for Dimethyl Fumarate in Preserving Islet \u03b2-Cell Function in Type 1 Diabetes Mellitus",
+        "status": "RECRUITING",
+        "updated": "2026-03-05",
+        "sponsor": "Nanjing Medical University",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate Enteric-coated Capsules"
           ]
         }
       },
@@ -17491,6 +22194,96 @@ const feeds = {
         }
       },
       {
+        "id": "NCT07366268",
+        "title": "Evaluation the Topical Apremilast Nanoformulation in Treatment of Localized Plaque Psoriasis",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2026-03-03",
+        "sponsor": "Assiut University",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast Nanoformula 0.3\u066a"
+          ]
+        }
+      },
+      {
+        "id": "NCT05911906",
+        "title": "An Open-label, Clinical Feasibility Study of the Efficacy of Remdesivir for Long-COVID.",
+        "status": "COMPLETED",
+        "updated": "2026-02-20",
+        "sponsor": "University of Derby",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT05041907",
+        "title": "Finding Treatments for COVID-19: A Trial of Antiviral Pharmacodynamics in Early Symptomatic COVID-19 (PLATCOV)",
+        "status": "RECRUITING",
+        "updated": "2026-02-19",
+        "sponsor": "University of Oxford",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04227314",
+        "title": "Randomized Double Blind Controlled Trial Comparing the Safety and Efficacy of Apremilast Versus Placebo in Severe Forms of Recurrent Aphthous Stomatitis",
+        "status": "RECRUITING",
+        "updated": "2026-02-17",
+        "sponsor": "University Hospital, Rouen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT04292080",
+        "title": "Long-Term Analysis of DImethyl Fumarate, to Slow the Growth of Areas of Geographic Atrophy",
+        "status": "RECRUITING",
+        "updated": "2026-02-04",
+        "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate (TECFIDERA\u2122)"
+          ]
+        }
+      },
+      {
+        "id": "NCT06324435",
+        "title": "Apremilast for Alcohol Use Disorder Treatment in Women and Men",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "updated": "2026-02-03",
+        "sponsor": "Yale University",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT07370922",
         "title": "Glucagon-Like Peptide 1 Receptor Agonist in Diabetes Mellitus Management in Children and Adolescents With Transfusion-Dependent Thalassemia",
         "status": "COMPLETED",
@@ -17502,6 +22295,52 @@ const feeds = {
         "matches": {
           "Trulicity": [
             "Dulaglutide 0.75Mg/0.5Ml Inj Pen"
+          ]
+        }
+      },
+      {
+        "id": "NCT07007091",
+        "title": "A Study to Assess the Relative Bioavailability of Risankizumab Following Subcutaneous Administrations With a Pre-Filled Syringe or an On-Body Injector in Healthy Adult Participants",
+        "status": "COMPLETED",
+        "updated": "2026-01-27",
+        "sponsor": "AbbVie",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Skyrizi": [
+            "Risankizumab",
+            "Risankizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07337434",
+        "title": "To Check Comparison of Apremilast and Methotrexate Efficacy in Patients With Moderate to Severe Plaque Psoriasis Presented to Tertiary Care Hospital",
+        "status": "RECRUITING",
+        "updated": "2026-01-13",
+        "sponsor": "Syeda Sana Zaman",
+        "phases": [
+          "EARLY_PHASE1"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT06122649",
+        "title": "A Study to Investigate Efficacy and Safety of Apremilast 30 mg Twice Daily (BID) in Chinese Participants With Moderate to Severe Plaque-type Psoriasis (PsO)",
+        "status": "COMPLETED",
+        "updated": "2026-01-05",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "apremilast"
           ]
         }
       },
@@ -17537,6 +22376,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06260904",
+        "title": "Efficacy and Safety of add-on Apremilast Versus add-on Methotrexate in Patients With Oral Lichen Planus",
+        "status": "COMPLETED",
+        "updated": "2025-12-03",
+        "sponsor": "All India Institute of Medical Sciences, Bhubaneswar",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT06108544",
+        "title": "A Study About How Well TAK-279 Works and Its Safety in Participants With Moderate-to-severe Plaque Psoriasis During 60 Weeks of Treatment With a Withdrawal and Retreatment Period",
+        "status": "COMPLETED",
+        "updated": "2025-11-20",
+        "sponsor": "Takeda",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT05152888",
         "title": "The Impact of Pcsk-9 Inhibition on PET CFR in Patients at High CV Risk",
         "status": "RECRUITING",
@@ -17552,6 +22421,37 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04843761",
+        "title": "ACTIV-3b: Therapeutics for Severely Ill Inpatients With COVID-19",
+        "status": "COMPLETED",
+        "updated": "2025-10-24",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir",
+            "Remdesivir Placebo"
+          ]
+        }
+      },
+      {
+        "id": "NCT06088043",
+        "title": "A Study About How Well TAK-279 Works and Its Safety in Participants With Moderate-to-severe Plaque Psoriasis During 52 Weeks of Treatment",
+        "status": "COMPLETED",
+        "updated": "2025-10-24",
+        "sponsor": "Takeda",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT04082442",
         "title": "Evolocumab in Patients With Acute MI",
         "status": "COMPLETED",
@@ -17563,6 +22463,52 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT02386553",
+        "title": "A Study of Multiple Doses of Nusinersen (ISIS 396443) Delivered to Infants With Genetically Diagnosed and Presymptomatic Spinal Muscular Atrophy",
+        "status": "COMPLETED",
+        "updated": "2025-10-20",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT06729593",
+        "title": "Remdesivir for Severely Ill Inpatients With COVID-19 (An ACTIV-3b/TESICO Treatment Trial)",
+        "status": "COMPLETED",
+        "updated": "2025-10-09",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir",
+            "Remdesivir Placebo"
+          ]
+        }
+      },
+      {
+        "id": "NCT07197164",
+        "title": "Safety and Effectiveness of a Remdesivir Treatment to Prevent Severe COVID-19 in Kidney Transplant Patients",
+        "status": "RECRUITING",
+        "updated": "2025-09-29",
+        "sponsor": "Fundaci\u00f3n FLS de Lucha Contra el Sida, las Enfermedades Infecciosas y la Promoci\u00f3n de la Salud y la Ciencia",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir (RDV)"
           ]
         }
       },
@@ -17608,6 +22554,21 @@ const feeds = {
         "matches": {
           "Repatha": [
             "Evolocumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT07138833",
+        "title": "A Phase IV Study of Dimethyl Fumarate Enteric-coated Capsules for Relapsing Multiple Sclerosis (RMS)",
+        "status": "NOT_YET_RECRUITING",
+        "updated": "2025-08-24",
+        "sponsor": "Qilu Pharmaceutical (Hainan) Co., Ltd.",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate Enteric-coated Capsules"
           ]
         }
       },
@@ -17672,6 +22633,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT06873633",
+        "title": "Safety, Pharmacokinetics, and Antiviral Activity of Remdesivir (VEKLURY\u00ae) in Hospitalized Children With RSV",
+        "status": "RECRUITING",
+        "updated": "2025-07-23",
+        "sponsor": "PENTA Foundation",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT03774875",
+        "title": "A Study of the Impact of Apremilast (CC-10004) on Quality of Life, Efficacy, and Safety in Adults With Manifestations of Plaque Psoriasis and Impaired Quality of Life",
+        "status": "COMPLETED",
+        "updated": "2025-07-10",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
         "id": "NCT04992065",
         "title": "A Research Study Looking at How NNC0385-0434 Tablets Work to Lower Blood Cholesterol in People With Heart Disease or a High Risk of Heart Disease",
         "status": "COMPLETED",
@@ -17687,6 +22678,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04089566",
+        "title": "Study of Nusinersen (BIIB058) in Participants With Spinal Muscular Atrophy",
+        "status": "COMPLETED",
+        "updated": "2025-06-05",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
         "id": "NCT04979910",
         "title": "Targeting IL-17A for Treatment-Resistant Depression",
         "status": "COMPLETED",
@@ -17698,6 +22704,36 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab"
+          ]
+        }
+      },
+      {
+        "id": "NCT04865237",
+        "title": "SARS-CoV-2 Human Challenge Characterisation Study",
+        "status": "COMPLETED",
+        "updated": "2025-05-16",
+        "sponsor": "Imperial College London",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT05658484",
+        "title": "A Study of Dimethyl Fumarate (DMF) in Relapsing Forms of Multiple Sclerosis (RMS) Participants in China",
+        "status": "COMPLETED",
+        "updated": "2025-05-16",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl fumarate"
           ]
         }
       },
@@ -17762,6 +22798,81 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05174065",
+        "title": "Phase 3, Randomized Study of Apremilast in Japanese Participants With Palmoplantar Pustulosis (PPP)",
+        "status": "COMPLETED",
+        "updated": "2025-04-09",
+        "sponsor": "Amgen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast"
+          ]
+        }
+      },
+      {
+        "id": "NCT06860282",
+        "title": "A Study of CX2101A Enteric-Coated Tablets in Healthy Chinese Adult Subjects",
+        "status": "COMPLETED",
+        "updated": "2025-03-06",
+        "sponsor": "Heronova Pharmaceuticals",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT06850597",
+        "title": "Efficacy and Safety of Dimethyl Fumarate Among Patients with Mild Cognitive Impairment and Dementia Due to Alzheimer's Disease",
+        "status": "RECRUITING",
+        "updated": "2025-02-27",
+        "sponsor": "Medical University of Lodz",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "dimethyl fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT06509984",
+        "title": "A 20-Week Study Assessing the Efficacy of Apremilast in Patients with EB Simplex Generalized",
+        "status": "RECRUITING",
+        "updated": "2025-02-24",
+        "sponsor": "Centre Hospitalier Universitaire de Nice",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Otezla": [
+            "Apremilast treatment"
+          ]
+        }
+      },
+      {
+        "id": "NCT04784559",
+        "title": "Trial to Determine the Efficacy/Safety of Plitidepsin vs Control in Patients With Moderate COVID-19 Infection",
+        "status": "TERMINATED",
+        "updated": "2025-02-21",
+        "sponsor": "PharmaMar",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
         "id": "NCT05659537",
         "title": "A Study of Dulaglutide (LY2189265) in Participants With Type 2 Diabetes Mellitus in India",
         "status": "COMPLETED",
@@ -17808,6 +22919,36 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05780437",
+        "title": "AZD7442 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial)",
+        "status": "COMPLETED",
+        "updated": "2025-02-04",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT06792214",
+        "title": "Antiviral Strategies in the Prevention of Long-term Cardiovascular Outcomes Following COVID-19: The paxloviD/Remdesivir Effectiveness For the prEvention of loNg coviD Clinical Trial",
+        "status": "RECRUITING",
+        "updated": "2025-01-24",
+        "sponsor": "Mount Sinai Hospital, Canada",
+        "phases": [
+          "PHASE4"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
         "id": "NCT04515576",
         "title": "A Study of LY3493269 in Participants With Type 2 Diabetes",
         "status": "COMPLETED",
@@ -17838,6 +22979,82 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04576494",
+        "title": "Study of the Functional Effects of Nusinersen in 5q-spinal Muscular Amyotrophy Adults (SMA Type 2 or 3 Forms)",
+        "status": "COMPLETED",
+        "updated": "2024-12-04",
+        "sponsor": "CHU de Reims",
+        "phases": [
+          "NA"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT02594124",
+        "title": "A Study for Participants With Spinal Muscular Atrophy (SMA) Who Previously Participated in Nusinersen (ISIS 396443) Investigational Studies",
+        "status": "COMPLETED",
+        "updated": "2024-10-22",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Spinraza": [
+            "nusinersen"
+          ]
+        }
+      },
+      {
+        "id": "NCT04575064",
+        "title": "An International Randomized Trial of Additional Treatments for COVID-19 in Hospitalized Patients Who Are All Receiving the Local Standard of Care - WHO-SOLIDARITY-GERMANY",
+        "status": "WITHDRAWN",
+        "updated": "2024-10-09",
+        "sponsor": "Professor Dr. Bernd M\u00fchlbauer",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04483960",
+        "title": "Australasian COVID-19 Trial (ASCOT) ADAptive Platform Trial",
+        "status": "UNKNOWN",
+        "updated": "2024-05-16",
+        "sponsor": "University of Melbourne",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04970719",
+        "title": "Baricitinib in Hospitalized Covid-19 Patients With Diabetes Mellitus",
+        "status": "WITHDRAWN",
+        "updated": "2024-04-09",
+        "sponsor": "Bangladesh Institute of Research and Rehabilitation in Diabetes, Endocrine and Metabolic Disorders",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
         "id": "NCT05030415",
         "title": "Ixekizumab in Adult Patients With Lichen Planus and Lichen Planopilaris",
         "status": "COMPLETED",
@@ -17849,6 +23066,22 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab Auto-Injector"
+          ]
+        }
+      },
+      {
+        "id": "NCT05417269",
+        "title": "IMCY-0141 Safety and Efficacy in Multiple Sclerosis - ISEMIS Study",
+        "status": "UNKNOWN",
+        "updated": "2024-03-08",
+        "sponsor": "Imcyse SA",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate"
           ]
         }
       },
@@ -17868,6 +23101,82 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05780541",
+        "title": "PF-07304814 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial)",
+        "status": "TERMINATED",
+        "updated": "2024-02-09",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04431453",
+        "title": "Study of Remdesivir in Participants Below 18 Years Old With COVID-19",
+        "status": "COMPLETED",
+        "updated": "2024-02-06",
+        "sponsor": "Gilead Sciences",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT05925140",
+        "title": "LUSZ Treatment Efficacy in Hospitalized COVID-19 Patients",
+        "status": "UNKNOWN",
+        "updated": "2024-02-06",
+        "sponsor": "Lebanese University",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir (RDV)"
+          ]
+        }
+      },
+      {
+        "id": "NCT05780463",
+        "title": "MP0420 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial)",
+        "status": "COMPLETED",
+        "updated": "2024-02-05",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT05780424",
+        "title": "BRII-196/BRII-198 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial)",
+        "status": "COMPLETED",
+        "updated": "2024-02-05",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
         "id": "NCT05503875",
         "title": "Immunoclassification of Psoriasis: a Strategy for Precision Medicine",
         "status": "RECRUITING",
@@ -17883,6 +23192,82 @@ const feeds = {
         }
       },
       {
+        "id": "NCT05780268",
+        "title": "LY3819253 (LY-CoV555) for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial)",
+        "status": "COMPLETED",
+        "updated": "2023-12-27",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT05780281",
+        "title": "VIR-7831 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial)",
+        "status": "COMPLETED",
+        "updated": "2023-12-27",
+        "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04891497",
+        "title": "Combination of the Immune Modulator Dimethyl Fumarate With Intraarterial Treatment in Acute Ischemic Stroke",
+        "status": "WITHDRAWN",
+        "updated": "2023-10-25",
+        "sponsor": "Xuanwu Hospital, Beijing",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT04890353",
+        "title": "Impact of an Immune Modulator Dimethyl Fumarate on Acute Ischemic Stroke",
+        "status": "TERMINATED",
+        "updated": "2023-10-25",
+        "sponsor": "Xuanwu Hospital, Beijing",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl fumarate"
+          ]
+        }
+      },
+      {
+        "id": "NCT04890379",
+        "title": "Dimethyl Fumarate for the Treatment of Intracerebral Hemorrhage",
+        "status": "WITHDRAWN",
+        "updated": "2023-10-25",
+        "sponsor": "Xuanwu Hospital, Beijing",
+        "phases": [
+          "PHASE2"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl fumarate"
+          ]
+        }
+      },
+      {
         "id": "NCT06085079",
         "title": "Ixekizumab for the Management of Refractory Non-Infectious Uveitis: A Proof-of-Concept Study",
         "status": "UNKNOWN",
@@ -17894,6 +23279,67 @@ const feeds = {
         "matches": {
           "Taltz": [
             "Ixekizumab Prefilled Syringe"
+          ]
+        }
+      },
+      {
+        "id": "NCT04713176",
+        "title": "Efficacy and Safety of DWJ1248 With Remdesivir in Severe COVID-19 Patients",
+        "status": "TERMINATED",
+        "updated": "2023-09-29",
+        "sponsor": "Daewoong Pharmaceutical Co. LTD.",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "DWJ1248 with Remdesivir",
+            "Placebo with Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT04593940",
+        "title": "Immune Modulators for Treating COVID-19",
+        "status": "COMPLETED",
+        "updated": "2023-09-25",
+        "sponsor": "Daniel Benjamin",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Veklury": [
+            "Remdesivir"
+          ]
+        }
+      },
+      {
+        "id": "NCT01281111",
+        "title": "Alternate Dosing Regimens of BG00012 in Healthy Volunteers",
+        "status": "COMPLETED",
+        "updated": "2023-08-23",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE1"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate (BG00012)"
+          ]
+        }
+      },
+      {
+        "id": "NCT03870763",
+        "title": "Study to Evaluate the Efficacy and Safety of Dimethyl Fumarate (Tecfidera) and Peginterferon Beta-1a (Plegridy) for the Treatment of Relapsing-Remitting Multiple Sclerosis in Pediatric Participants",
+        "status": "TERMINATED",
+        "updated": "2023-06-15",
+        "sponsor": "Biogen",
+        "phases": [
+          "PHASE3"
+        ],
+        "matches": {
+          "Tecfidera": [
+            "Dimethyl Fumarate"
           ]
         }
       },
@@ -18049,6 +23495,21 @@ const feeds = {
         }
       },
       {
+        "id": "NCT04050852",
+        "title": "Pulmonary Function Test Changes and Respiratory Muscle Strength Trends in Spinal Muscular Atrophy Patients Receiving Nusinersen Treatments",
+        "status": "WITHDRAWN",
+        "updated": "2021-06-29",
+        "sponsor": "NYU Langone Health",
+        "phases": [
+          "EARLY_PHASE1"
+        ],
+        "matches": {
+          "Spinraza": [
+            "Nusinersen Treatments"
+          ]
+        }
+      },
+      {
         "id": "NCT03364309",
         "title": "A Study of Ixekizumab (LY2439821) in Chinese Participants With Moderate-to-Severe Plaque Psoriasis",
         "status": "COMPLETED",
@@ -18145,6 +23606,11 @@ const feeds = {
             "year": 2024,
             "revenue": 64168,
             "rd": 17938
+          },
+          {
+            "year": 2023,
+            "revenue": 60115,
+            "rd": 30531
           }
         ],
         "status": "Reviewed filings"
@@ -18154,7 +23620,9 @@ const feeds = {
         "name": "AbbVie",
         "cik": "0001551152",
         "products": [
-          "Humira"
+          "Humira",
+          "Skyrizi",
+          "Rinvoq"
         ],
         "filing": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
         "annual": [
@@ -18167,6 +23635,11 @@ const feeds = {
             "year": 2024,
             "revenue": 56334,
             "rd": 12791
+          },
+          {
+            "year": 2023,
+            "revenue": 54318,
+            "rd": 7675
           }
         ],
         "status": "Reviewed filings"
@@ -18177,7 +23650,8 @@ const feeds = {
         "cik": "0000014272",
         "products": [
           "Opdivo",
-          "Yervoy"
+          "Yervoy",
+          "Eliquis"
         ],
         "filing": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
         "annual": [
@@ -18190,6 +23664,11 @@ const feeds = {
             "year": 2024,
             "revenue": 48300,
             "rd": 11159
+          },
+          {
+            "year": 2023,
+            "revenue": 45006,
+            "rd": 9299
           }
         ],
         "status": "Reviewed filings"
@@ -18199,7 +23678,8 @@ const feeds = {
         "name": "Amgen",
         "cik": "0000318154",
         "products": [
-          "Repatha"
+          "Repatha",
+          "Otezla"
         ],
         "filing": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
         "annual": [
@@ -18212,6 +23692,11 @@ const feeds = {
             "year": 2024,
             "revenue": 33424,
             "rd": 5964
+          },
+          {
+            "year": 2023,
+            "revenue": 28190,
+            "rd": 4784
           }
         ],
         "status": "Reviewed filings"
@@ -18223,7 +23708,9 @@ const feeds = {
         "products": [
           "Mounjaro",
           "Trulicity",
-          "Taltz"
+          "Taltz",
+          "Verzenios",
+          "Olumiant"
         ],
         "filing": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
         "annual": [
@@ -18236,12 +23723,102 @@ const feeds = {
             "year": 2024,
             "revenue": 45043,
             "rd": 10991
+          },
+          {
+            "year": 2023,
+            "revenue": 34124,
+            "rd": 9313
+          }
+        ],
+        "status": "Reviewed filings"
+      },
+      {
+        "id": "PFE",
+        "name": "Pfizer",
+        "cik": "0000078003",
+        "products": [
+          "Ibrance",
+          "Xeljanz",
+          "Eliquis"
+        ],
+        "filing": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+        "annual": [
+          {
+            "year": 2025,
+            "revenue": 62579,
+            "rd": 10437
+          },
+          {
+            "year": 2024,
+            "revenue": 63627,
+            "rd": 10822
+          },
+          {
+            "year": 2023,
+            "revenue": 59553,
+            "rd": 10679
+          }
+        ],
+        "status": "Reviewed filings"
+      },
+      {
+        "id": "GILD",
+        "name": "Gilead Sciences",
+        "cik": "0000882095",
+        "products": [
+          "Veklury",
+          "Trodelvy"
+        ],
+        "filing": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+        "annual": [
+          {
+            "year": 2025,
+            "revenue": 29443,
+            "rd": 5799
+          },
+          {
+            "year": 2024,
+            "revenue": 28754,
+            "rd": 5907
+          },
+          {
+            "year": 2023,
+            "revenue": 27116,
+            "rd": 5718
+          }
+        ],
+        "status": "Reviewed filings"
+      },
+      {
+        "id": "BIIB",
+        "name": "Biogen",
+        "cik": "0000875045",
+        "products": [
+          "Tecfidera",
+          "Spinraza"
+        ],
+        "filing": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm",
+        "annual": [
+          {
+            "year": 2025,
+            "revenue": 9890.6,
+            "rd": 1778.6
+          },
+          {
+            "year": 2024,
+            "revenue": 9675.9,
+            "rd": 1980.3
+          },
+          {
+            "year": 2023,
+            "revenue": 9835.6,
+            "rd": 2445.4
           }
         ],
         "status": "Reviewed filings"
       }
     ],
     "units": "USD millions",
-    "reviewed": "2026-12-17"
+    "reviewed": "2026-12-21"
   }
 };
